@@ -22,43 +22,41 @@ li::marker { color: #167887; font-size: 8pt; }
 .project { margin-bottom: 4pt; padding-left: 9pt; border-left: 2pt solid #a9d1d8; }
 .project strong, .skills strong { color: #49335f; }
 .skills { margin-bottom: 3pt; font-size: 9.3pt; }
-</style></head><body><header><h1>Kayla Young</h1><p class="headline">Senior QA Engineer | Healthcare SaaS &amp; AI Workflows</p>
+</style></head><body><header><h1>Kayla Young</h1><p class="headline">QA Engineer | Software Testing &amp; Test Automation</p>
 <p class="contact">Bentonville, AR | Remote | <a href="mailto:kayla@snackdriven.com">kayla@snackdriven.com</a></p>
 <p class="contact"><a href="https://snackdriven.com/portfolio/">snackdriven.com/portfolio</a> | <a href="https://linkedin.com/in/snackdriven">linkedin.com/in/snackdriven</a> | <a href="https://github.com/snackdriven">github.com/snackdriven</a></p>
 </header>
 <h2>Summary</h2>
-<p>QA engineer with 6+ years in healthcare and SaaS. I test whether data saved, workflows finished, and releases match their scope. I define requirements and acceptance checks for AI-assisted work, direct implementation, and verify the results against the software.</p>
+<p>QA engineer with 6+ years of experience testing healthcare and SaaS applications. Hands-on experience in exploratory and regression testing, API validation, Playwright end-to-end automation, and release readiness. Investigates complex defects and verifies that workflows persist the expected data.</p>
 <h2>Experience</h2>
 <div class="row"><span class="company">Chorus Innovations</span><span class="date">Apr 2023 - Present | Remote</span></div>
 <div class="row"><span class="role">Senior QA Engineer</span><span class="date">Sep 2026 - Present</span></div>
-<ul>
-<li>Led a four-day staging investigation of 250 documented findings, grouped into 23 recurring patterns, 22 data risks and five decisions for product owners to resolve. Stored-data claims required save-and-readback evidence; higher-impact findings got a second review.</li>
-<li>Chose the test layer for care-module checks: GraphQL for stored values and server rules; UI coverage for interface-calculated values such as BMI.</li>
-</ul>
 <div class="row"><span class="role">Senior QA Specialist</span><span class="date">Sep 2024 - Sep 2026</span></div>
+<p>Selected work across both roles</p>
 <ul>
-<li>Coordinated release readiness (Apr-Oct 2026, spanning promotion): reconciled ticket scope with merged code, prepared release candidates and staging smokes, and handed release and rollback versions to infrastructure.</li>
-<li>Specified shared end-to-end test-setup changes that merged after engineering review: missing modules fail immediately; retries are limited to transient database-connection failures.</li>
-<li>Designed a release-status workflow combining Jira, GitHub PR state and release discussions. Engineering leadership requested Confluence delivery; colleagues used the updates for demo-readiness questions. Kept QA acceptance verdicts human-written.</li>
+<li>Developed and maintained Playwright end-to-end coverage for multi-step healthcare workflows. Defined test cases and validated AI-assisted changes to tests and shared setup.</li>
+<li>Built GraphQL test-data seeding with retries for transient failures and safeguards against production writes. Configured Playwright projects with explicit seed dependencies and parallel or single-worker execution.</li>
+<li>Troubleshot GitHub Actions failures involving caching, timeouts, build sequencing, and flaky navigation tests.</li>
+<li>Extended shared test setup and flake reporting across suites. Documented how to run the suites and how the harness was organized.</li>
+<li>Led a staging investigation using save-and-readback checks to identify data integrity risks. Chose API or UI coverage based on where business rules ran and how data was stored.</li>
+<li>Coordinated release readiness by reconciling ticket scope with merged code, preparing staging smoke tests, and documenting rollback versions.</li>
 </ul>
 <div class="row"><span class="role">Software QA Specialist</span><span class="date">Apr 2023 - Sep 2024</span></div>
 <ul>
-<li>Tested healthcare applications across React, GraphQL and a legacy no-code platform; documented exploratory, regression and smoke coverage in Jira and Testmo.</li>
+<li>Performed exploratory, regression, smoke, and API testing across healthcare applications. Tracked defects and coverage in Jira and Testmo.</li>
 </ul>
 <div class="row"><span class="company">Ultranauts Inc</span><span class="date">Feb 2020 - Feb 2023 | Remote</span></div>
 <div class="row"><span class="role">Software Quality Engineer II</span><span class="date">Oct 2021 - Feb 2023</span></div>
 <ul>
-<li>Planned exploratory and regression tests for multi-role workflows and complex business rules; weighed automation benefit against maintenance cost.</li>
+<li>Planned exploratory and regression tests for multi-role workflows and complex business rules. Weighed automation benefits against maintenance costs.</li>
 </ul>
 <div class="row"><span class="role">QA Tester / Software QA Engineer I</span><span class="date">Feb 2020 - Sep 2021</span></div>
 <p>Performed manual and exploratory testing across client projects.</p>
 <h2>Selected projects</h2>
-<p>Personal builds: I define the behavior and acceptance checks, direct implementation, and verify the results; AI writes the code.</p>
-<p class="project"><strong><a href="https://snackdriven.com/portfolio/projects/agent-evaluation.html">Paging Dr. Placebo.</a></strong> Specified a synthetic scheduling-agent evaluation lab that checks claimed outcomes against saved state. Used planted contradictions to test the checker. Fictional data; evaluates the harness, not live-model accuracy.</p>
-<p class="project"><strong><a href="https://snackdriven.com/portfolio/projects/qa-workflow.html">Personal QA workflow.</a></strong> Designed handoffs from ticket context and investigation through adversarial review to a human verdict; corrected misleading evidence and overstated coverage.</p>
-<p class="project"><strong><a href="https://snackdriven.com/portfolio/projects/al80-studio.html">AL80 Studio.</a></strong> Confirmed a keyboard-display fix on hardware after successful transfer logs still left the old picture on screen.</p>
+<p class="project"><strong><a href="https://snackdriven.com/portfolio/projects/al80-studio.html">AL80 Studio.</a></strong> Verified a keyboard-display fix on hardware after finding that transfer logs reported success while the old image stayed on screen.</p>
+<p class="project"><strong><a href="https://snackdriven.com/portfolio/projects/qa-workflow.html">Personal QA workflow.</a></strong> Designed an AI-assisted process for investigating defects and reviewing evidence, with human-owned QA acceptance decisions.</p>
 <h2>Skills &amp; tools</h2>
-<p class="skills"><strong>QA:</strong> Test planning, exploratory and regression testing, acceptance criteria, API/GraphQL testing, persistence checks, defect investigation, release-risk assessment</p>
-<p class="skills"><strong>AI workflows:</strong> Workflow design, agent configuration, output evaluation, adversarial review, claim-versus-state checks, Claude Code, Codex, Model Context Protocol (MCP)</p>
-<p class="skills"><strong>Tools:</strong> Playwright (AI-assisted investigation), Jira, Testmo, Git, GitHub Actions, GraphQL, SQL familiarity</p>
+<p class="skills"><strong>QA:</strong> Exploratory, regression, and smoke testing, test planning, defect investigation, acceptance criteria, release validation</p>
+<p class="skills"><strong>Automation &amp; CI:</strong> Playwright, end-to-end testing, test-data seeding, parallel execution, flaky-test troubleshooting, GitHub Actions</p>
+<p class="skills"><strong>Tools:</strong> API testing, GraphQL, SQL familiarity, Jira, Testmo, Git</p>
 </body></html>

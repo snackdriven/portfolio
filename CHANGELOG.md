@@ -9,6 +9,8 @@ and numbered releases follow [Semantic Versioning](https://semver.org/spec/v2.0.
 
 ### Changed
 
+- Update the one-page resume to foreground hands-on testing, Playwright test infrastructure, and CI troubleshooting.
+
 - Drop the "Permission is not proof" link to the now-hidden "Polite until unprompted".
 - Hide "Dear diary, allegedly" and "Polite until unprompted" from the log listing ("Dictated, not read" carries the full story); trim "The tale of two Tobys" and drop its section headers; rework "Polite until unprompted" into first person with a single closing line and matching excerpt and description; dry out one paragraph of "Keeping the haunted shop stocked".
 

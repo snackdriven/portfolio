@@ -7,8 +7,8 @@ from pypdf.generic import DictionaryObject, NameObject
 
 
 READING_LABELS = [
-    'Paging Dr. Placebo.', 'Personal QA workflow.', 'AL80 Studio.',
-    'QA:', 'AI workflows:', 'Tools:',
+    'AL80 Studio.', 'Personal QA workflow.',
+    'QA:', 'Automation & CI:', 'Tools:',
 ]
 
 
@@ -131,7 +131,6 @@ def render():
     expected_links = {
         'mailto:kayla@snackdriven.com', 'https://snackdriven.com/portfolio/',
         'https://linkedin.com/in/snackdriven', 'https://github.com/snackdriven',
-        'https://snackdriven.com/portfolio/projects/agent-evaluation.html',
         'https://snackdriven.com/portfolio/projects/qa-workflow.html',
         'https://snackdriven.com/portfolio/projects/al80-studio.html',
     }
@@ -149,7 +148,10 @@ def render():
         descriptor = descriptor.get_object() if descriptor else {}
         assert any(key in descriptor for key in ['/FontFile', '/FontFile2', '/FontFile3']), f'Expected embedded font: {font.get("/BaseFont")}'
     text = reader.pages[0].extract_text()
-    for required in ['Kayla Young', 'Chorus Innovations', 'Ultranauts', '250', '23', 'GraphQL', 'Paging Dr. Placebo']:
+    for required in [
+        'Kayla Young', 'Chorus Innovations', 'Ultranauts', 'Playwright',
+        'GraphQL test-data seeding', 'GitHub Actions', 'AI-assisted changes',
+    ]:
         assert required in text, f'Missing extracted resume content: {required}'
     reading_text = ' '.join(structure_text(reader).split())
     for label in READING_LABELS:
