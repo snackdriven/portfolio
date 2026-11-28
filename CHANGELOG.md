@@ -9,6 +9,8 @@ and numbered releases follow [Semantic Versioning](https://semver.org/spec/v2.0.
 
 ### Changed
 
+- Lead the portfolio with hands-on QA and a Playwright infrastructure example, and align the social preview with the new focus.
+
 - Update the one-page resume to foreground hands-on testing, Playwright test infrastructure, and CI troubleshooting.
 
 - Drop the "Permission is not proof" link to the now-hidden "Polite until unprompted".

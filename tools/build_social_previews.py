@@ -11,7 +11,7 @@ OUT = ROOT / 'assets/social'
 FONTS = ROOT / 'tools/resume/fonts'
 CARDS = {
     'site': ('off the happy path', 'debugging, useful tools, and the decisions behind them.'),
-    'portfolio': ('Healthcare QA &\nAI workflows', 'test decisions, saved-state checks, and verified outcomes.'),
+    'portfolio': ('Software testing &\ntest automation', 'Exploratory testing, API validation, Playwright, and release readiness.'),
     'qa-workflow': ('from investigation\nto a human verdict', 'source context, adversarial review, and saved-state evidence.'),
     'al80-studio': ('the logs said yes.\nthe screen said no.', 'AL80 Studio: browser controls and hands-on hardware debugging.'),
     'felt-presence': ('letters from\na haunted craft shop', 'Felt Presence: reader fit, accepted pairs, and publication checks.'),
@@ -47,7 +47,8 @@ def render(slugs=None):
         draw.text((66, 385), description, font=body_font, fill='#B5B2C8')
         draw.line((64, 482, 1136, 482), fill='#625A76', width=2)
         draw.text((66, 514), 'Kayla Young', font=font('Inter.ttf', 26), fill='#E0DEE8')
-        draw.text((66, 555), 'Senior QA Engineer · Healthcare SaaS & AI Workflows', font=font('Inter.ttf', 21), fill='#72C5D9')
+        role = 'QA Engineer' if slug == 'portfolio' else 'Senior QA Engineer · Healthcare SaaS & AI Workflows'
+        draw.text((66, 555), role, font=font('Inter.ttf', 21), fill='#72C5D9')
         image.save(OUT / f'{slug}.png', optimize=True)
         print(OUT / f'{slug}.png')
 

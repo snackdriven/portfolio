@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Kayla Young, Senior QA engineer. Software investigation, test strategy, and release readiness, with AI-assisted tools that support the work.">
-<meta property="og:title" content="Kayla Young | Senior QA engineer">
-<meta property="og:description" content="QA investigations, release readiness, and the tools I use to test and review software.">
+<meta name="description" content="Kayla Young, QA Engineer. Exploratory testing, API validation, Playwright end-to-end automation, and release readiness for healthcare software.">
+<meta property="og:title" content="Kayla Young | QA Engineer, Software Testing &amp; Test Automation">
+<meta property="og:description" content="Hands-on software QA, from exploratory and API testing to Playwright test infrastructure and release validation.">
 <meta property="og:url" content="https://snackdriven.com/portfolio/">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://snackdriven.com/assets/social/portfolio.png?v=0ff14d74abae">
+<meta property="og:image" content="https://snackdriven.com/assets/social/portfolio.png?v=99b084ae0908">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Kayla Young: Healthcare QA and AI workflows.">
+<meta property="og:image:alt" content="Kayla Young: Software testing and test automation. Exploratory testing, API validation, Playwright, and release readiness.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://snackdriven.com/assets/social/portfolio.png?v=0ff14d74abae">
+<meta name="twitter:image" content="https://snackdriven.com/assets/social/portfolio.png?v=99b084ae0908">
 <link rel="canonical" href="https://snackdriven.com/portfolio/">
 <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
-<title>Kayla Young | Senior QA engineer</title>
+<title>Kayla Young | QA Engineer, Software Testing &amp; Test Automation</title>
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="portfolio.css">
 <script defer src="/assets/repo-shortcut.js"></script>
@@ -30,27 +30,39 @@
 <div id="portfolio-overview" class="portfolio-shell">
   <header class="pr-top"><a class="pr-host sd-brand" href="/"><img class="sd-brand-icon" src="/assets/brand/icon.svg" width="32" height="32" alt=""><img class="sd-brand-wordmark" src="/assets/brand/wordmark-tidy200-dark.svg" width="200" alt="snackdriven"></a><nav aria-label="Portfolio"><a href="#selected-projects">Work</a><a href="/">Log</a><a href="resume/kayla-young-resume.pdf">Resume PDF</a><a href="mailto:kayla@snackdriven.com">Email</a></nav></header>
   <main id="main-content">
-  <section aria-labelledby="pr-name" class="pr-hero"><h1 class="pr-name" id="pr-name">Kayla Young</h1><p class="pr-role">Senior QA Engineer &middot; Healthcare SaaS &amp; AI Workflows</p><div class="pr-introduction"><div><h2 class="pr-promise">I investigate software problems and test whether the fixes hold up.</h2><p class="pr-copy">I check whether data saved, workflows finished, and releases match their scope. I define the requirements and checks for AI-assisted work, direct implementation, and verify the result against the software.</p><div class="pr-actions"><a class="pr-button" href="#selected-projects">Explore the work</a><a class="pr-link" href="resume/kayla-young-resume.pdf">One-page resume</a></div></div><aside class="pr-intro-side"><p><strong>6+ years in QA</strong>Healthcare software, test strategy, and release readiness.</p><p><strong>Arkansas &middot; Fully remote</strong>Looking for work in quality engineering, AI evaluation and AI-assisted workflows.</p></aside></div></section>
+  <section aria-labelledby="pr-name" class="pr-hero"><h1 class="pr-name" id="pr-name">Kayla Young</h1><p class="pr-role">QA Engineer &middot; Software Testing &amp; Test Automation</p><div class="pr-introduction"><div><h2 class="pr-promise">I investigate software problems and test whether the fixes hold up.</h2><p class="pr-copy">I test healthcare software through exploratory testing, API checks, and Playwright end-to-end tests. I check that data saves, workflows finish, and the build we tested is the one that ships.</p><div class="pr-actions"><a class="pr-button" href="#selected-projects">Explore the work</a><a class="pr-link" href="resume/kayla-young-resume.pdf">One-page resume</a></div></div><aside class="pr-intro-side"><p><strong>6+ years in QA</strong>Healthcare software, test strategy, and release readiness.</p><p><strong>Arkansas &middot; Fully remote</strong>Looking for remote QA engineering roles spanning exploratory testing and test automation.</p></aside></div></section>
   <section id="selected-projects" class="pr-selected" aria-labelledby="projects-heading">
     <div class="pr-section-head"><h2 id="projects-heading">Selected work</h2></div>
-    <article class="project pr-case">
-      <div><p class="pr-context">Professional QA &middot; April&ndash;October 2026</p><h3>Release readiness</h3><a class="project-link pr-link" href="projects/release-readiness.html">Read the case study</a></div>
-      <dl class="pr-evidence"><div><dt>My work</dt><dd>I compared ticket scope with merged code, prepared release candidates, and checked what was actually deployed.</dd></div><div><dt>The result</dt><dd>Engineering relied on my release cuts; delivery used my production updates to answer demo-readiness questions.</dd></div><div><dt>Shared QA improvement</dt><dd>Shared test-setup fixes merged after engineering review: missing modules fail immediately, and retries are limited to transient database-connection failures. <a href="projects/release-readiness.html#shared-qa">What changed</a></dd></div></dl>
+    <article class="project pr-case" id="playwright-infrastructure">
+      <div>
+        <p class="pr-context">Professional QA &middot; Test automation</p>
+        <h3>Playwright test infrastructure</h3>
+        <a class="project-link pr-link" href="projects/release-readiness.html#shared-qa">See the shared test setup example</a>
+      </div>
+      <dl class="pr-evidence">
+        <div><dt>Test data and execution</dt><dd>I built GraphQL test-data seeding with safeguards against production writes. I configured which Playwright projects needed seeded data and which could run in parallel or on one worker.</dd></div>
+        <div><dt>CI and shared tools</dt><dd>I troubleshot GitHub Actions failures, including timeouts, build sequencing, and flaky navigation tests. I extended shared setup and flake reporting across test suites.</dd></div>
+        <div><dt>My role</dt><dd>I defined end-to-end test cases for multi-step healthcare workflows and validated AI-assisted changes to the tests and shared setup.</dd></div>
+      </dl>
     </article>
     <article class="project pr-case">
       <div><p class="pr-context">Professional QA</p><h3>Platform investigation</h3><a class="project-link pr-link" href="projects/platform-investigation.html">Read the case study</a></div>
-      <dl class="pr-evidence"><div><dt>My work</dt><dd>I led a four-day staging investigation and reviewed 250 documented findings, grouping them into 23 patterns, 22 data risks and five decisions for owners. Stored-data claims needed save-and-readback evidence; higher-impact findings got a second review.</dd></div><div><dt>The result</dt><dd>The VP of Engineering shared the readout with the team.</dd></div></dl>
+      <dl class="pr-evidence"><div><dt>My work</dt><dd>I led a four-day staging investigation and reviewed 250 documented findings, grouping them into 23 patterns, 22 data risks and five decisions for owners. Stored-data claims needed save-and-readback evidence; higher-impact findings got a second review.</dd></div><div><dt>How I choose coverage</dt><dd>I use GraphQL to check stored values and server rules, and UI tests for calculations performed in the browser. For persistence checks, I compare values after reload and use an unaffected option as a control.</dd></div><div><dt>The result</dt><dd>The VP of Engineering shared the readout with the team.</dd></div></dl>
     </article>
-    <article class="project pr-case" id="agent-evaluation">
-<div><p class="pr-context">Agent evaluation &middot; Personal project</p><h3>Did the agent actually book it?</h3><a class="project-link pr-link" href="projects/agent-evaluation.html">Read the case study</a></div>
-<dl class="pr-evidence"><div><dt>The problem</dt><dd>A scheduling agent can say &ldquo;booked&rdquo; when no appointment was saved. The person relying on it is left with a promise the system never kept.</dd></div><div><dt>My work</dt><dd>I specified Paging Dr. Placebo: a synthetic lab that compares the agent&rsquo;s claim with saved state. I defined the requirements and acceptance checks, directed implementation, and used planted contradictions to test the checker.</dd></div><div><dt>The boundary</dt><dd>Fictional data and a deterministic default agent. This demonstrates evaluation-harness behavior, not live-model accuracy or clinical readiness.</dd></div></dl>
-</article>
+    <article class="project pr-case">
+      <div><p class="pr-context">Professional QA &middot; April&ndash;October 2026</p><h3>Release readiness</h3><a class="project-link pr-link" href="projects/release-readiness.html">Read the case study</a></div>
+      <dl class="pr-evidence"><div><dt>My work</dt><dd>I compared ticket scope with merged code, prepared release candidates, ran staging smoke tests, and checked what was actually deployed.</dd></div><div><dt>The result</dt><dd>Engineering relied on my release cuts, and delivery used my production updates to answer demo-readiness questions.</dd></div></dl>
+    </article>
     <section class="pr-personal" aria-labelledby="pr-personal-title">
       <div class="pr-section-head"><h2 id="pr-personal-title">QA tooling and personal projects</h2></div>
       <p class="pr-attribution">I set the behavior and acceptance checks for these builds, then direct AI implementation and test the result.</p>
       <article class="project pr-workflow">
         <div><p class="pr-context">Personal QA tooling</p><h3>A QA packet I can actually use.</h3><p class="pr-copy">I designed runbooks that bring ticket context and prior findings into a QA packet I can test from.</p><a class="project-link pr-link" href="projects/qa-workflow.html">Inside the workflow</a></div>
-        <div><p class="pr-review">Review caught incorrect environment labels and a loading screen presented as a saved result.</p><details><summary>A test-design decision</summary><p>Stored vitals and server rules needed GraphQL checks. BMI calculated in the interface needed UI coverage. For persistence checks, I compared recordings, HAR logs, and GraphQL values after reload, using an unaffected option as a control.</p></details></div>
+        <div><p class="pr-review">Review caught incorrect environment labels and a loading screen presented as a saved result.</p></div>
+      </article>
+      <article class="project pr-case" id="agent-evaluation">
+        <div><p class="pr-context">Agent evaluation &middot; Personal project</p><h3>Did the agent actually book it?</h3><a class="project-link pr-link" href="projects/agent-evaluation.html">Read the case study</a></div>
+        <dl class="pr-evidence"><div><dt>The problem</dt><dd>A scheduling agent can say &ldquo;booked&rdquo; when no appointment was saved. The person relying on it is left with a promise the system never kept.</dd></div><div><dt>My work</dt><dd>I specified Paging Dr. Placebo: a synthetic lab that compares the agent&rsquo;s claim with saved state. I defined the requirements and acceptance checks, directed implementation, and used planted contradictions to test the checker.</dd></div><div><dt>The boundary</dt><dd>Fictional data and a deterministic default agent. This demonstrates evaluation-harness behavior, not live-model accuracy or clinical readiness.</dd></div></dl>
       </article>
       <div class="pr-products">
         <article class="project">
