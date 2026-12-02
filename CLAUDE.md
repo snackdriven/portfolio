@@ -92,8 +92,6 @@ npm run serve          # local preview with --serve
 
 For personal work, keep assistant/model authorship and editorial attribution in internal records only. Never add agent bylines, publication-formatting notices or editorial credits to public-facing copy. Internal provenance belongs outside the article text.
 
-For personal work, keep assistant/model authorship and editorial attribution in internal records only. Never add agent bylines, publication-formatting notices or editorial credits to public-facing copy. Internal provenance belongs outside the article text.
-
 The blog is first-person, dry, self-deprecating, technically specific. When
 editing copy, preserve that. Concrete rules distilled from prior edits:
 
