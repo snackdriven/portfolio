@@ -22,9 +22,18 @@ layout: base.njk
     <aside class="geo-guestbook geo-only" aria-label="A little old-web ephemera">
       <div class="geo-rainbow" aria-hidden="true"></div>
       <p>This page has a horse. That is the whole reason.</p>
-      <div class="geo-counter" aria-label="Decorative visitor counter: 000041">000041</div>
-      <p class="geo-counter-note">A little counter for old times&rsquo; sake. Still stuck at 000041.</p>
+      <div class="geo-guestbook-row">
+      <picture class="geo-guest">
+        <source media="(prefers-reduced-motion: reduce)" srcset="/assets/horse-guestbook-guest-still.png">
+        <img src="/assets/horse-guestbook-guest.gif" width="160" height="240" alt="">
+      </picture>
+      <div class="geo-guestbook-details">
+      <div class="geo-counter">
+        <img src="https://hits.sh/snackdriven.com/somebody-has-to-love-the-horse/geocities.svg?extraCount=12&amp;label=visits&amp;color=151018&amp;labelColor=151018&amp;style=flat-square" alt="Visitor counter" referrerpolicy="no-referrer">
+      </div>
       <a class="geo-mail" href="mailto:kayla@snackdriven.com?subject=Hello%20from%20the%20horse%20page">Sign my guestbook <span>(by email)</span></a>
+      </div>
+      </div>
       <div class="geo-badges" aria-hidden="true"><span>Best viewed<br>with a horse</span><span>Personal<br>homepage</span><span>Always under<br>construction</span></div>
       <div class="geo-rainbow" aria-hidden="true"></div>
     </aside>
