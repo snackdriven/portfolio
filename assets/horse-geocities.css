@@ -1,22 +1,19 @@
 /* Optional, page-local old-web treatment. The normal essay is the initial view. */
 .geo-only { display: none; }
-.geo-switcher { margin: -12px 0 28px; }
 .geo-toggle {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  min-height: 44px;
-  padding: 9px 15px;
-  border: 1px solid var(--border);
+  display: inline;
+  padding: 0;
+  border: 0;
   border-radius: 0;
-  background: var(--bg-sidebar);
-  color: var(--fg);
-  font: 500 .85rem/1.4 var(--font-body);
+  background: transparent;
+  color: var(--teal);
+  font: inherit;
+  text-decoration: underline dotted;
+  text-underline-offset: .18em;
   cursor: pointer;
 }
-.geo-toggle[hidden] { display: none; }
-.geo-toggle:hover { border-color: var(--teal); }
-.geo-toggle-icon { color: var(--teal); font-size: 1.3em; }
+.geo-toggle:hover { text-decoration-style: solid; }
+.geo-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 
 @media screen {
   html[data-geocities="on"] {
@@ -49,8 +46,8 @@
     pointer-events: none;
     background-image: url('/assets/horse-star-glints.svg');
     background-size: 180px 180px;
-    opacity: .65;
-    animation: geo-twinkle 5.7s ease-in-out infinite alternate;
+    opacity: 1;
+    animation: geo-twinkle 2.4s ease-in-out infinite;
   }
   [data-geocities="on"] .shell { max-width: 980px; padding-top: 24px; }
   [data-geocities="on"] .topbar { display: none; }
@@ -62,17 +59,9 @@
     box-shadow: 12px 12px 0 #090825;
   }
   [data-geocities="on"] .geo-only { display: block; }
-  [data-geocities="on"] .geo-switcher { display: flex; justify-content: flex-end; margin: -64px 0 32px; }
   [data-geocities="on"] .geo-toggle {
-    background: #ded6ed;
-    border: 3px outset #eee7f9;
-    color: #271448;
-    font-family: Arial, sans-serif;
+    color: #41219c;
   }
-  [data-geocities="on"] .geo-toggle:hover { background: #eee4ff; }
-  [data-geocities="on"] .geo-toggle:active { border-style: inset; }
-  [data-geocities="on"] .geo-toggle:focus-visible { outline: 3px solid #41219c; outline-offset: 4px; }
-  [data-geocities="on"] .geo-toggle-icon { color: #70258c; }
   [data-geocities="on"] .geo-address { font: bold .9rem/1.6 'Courier New', monospace; letter-spacing: .01em; color: #493773; }
   [data-geocities="on"] .geo-welcome { text-align: center; }
   [data-geocities="on"] .geo-horse-parade { display: flex; align-items: center; justify-content: center; gap: 10px; }
@@ -116,11 +105,13 @@
   [data-geocities="on"] .site-footer a { color: #d9c5ff; }
   [data-geocities="on"] ::selection { background: #f3c5e0; color: #21103c; }
   @keyframes geo-shimmer { to { background-position: -200% 0; } }
-  @keyframes geo-twinkle { from { opacity: .18; } to { opacity: .95; } }
+  @keyframes geo-twinkle {
+    0%, 100% { opacity: .04; }
+    50% { opacity: 1; }
+  }
   @media (max-width: 600px) {
     [data-geocities="on"] .shell { padding: 12px 10px 32px; }
     [data-geocities="on"] .post-layout { padding: 18px 18px 28px; border-width: 5px; box-shadow: 4px 4px 0 #090825; }
-    [data-geocities="on"] .geo-switcher { margin: 0 0 22px; justify-content: center; }
     [data-geocities="on"] .post-back { margin-bottom: 14px; }
     [data-geocities="on"] .reading { font-size: 17px; }
     [data-geocities="on"] .geo-address { font-size: .76rem; }
@@ -132,4 +123,7 @@
     [data-geocities="on"] body::before { animation: none; }
   }
 }
-@media print { .geo-switcher, .geo-only { display: none !important; } }
+@media print {
+  .geo-only { display: none !important; }
+  .geo-toggle { color: inherit; text-decoration: none; }
+}
