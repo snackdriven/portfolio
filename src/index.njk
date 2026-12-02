@@ -14,6 +14,15 @@ blogcss: true
     <a class="work-route" href="/portfolio/">Explore my QA work <span aria-hidden="true">&rarr;</span></a>
   </div>
   <div class="reading">
+    <nav class="selected-writing" aria-label="Selected writing">
+      <h2>Start here</h2>
+      <ul>
+        <li><a href="/a-very-convincing-empty-table.html">A very convincing empty table</a> <span>· QA judgment</span></li>
+        <li><a href="/the-keyboard-screen-was-the-easy-part.html">I spent a week staring at bands</a> <span>· An investigation</span></li>
+        <li><a href="/some-assembly-preferred.html">Some assembly preferred</a> <span>· Music and making things</span></li>
+        <li><a href="/somebody-has-to-love-the-horse.html">Somebody has to love the horse</a> <span>· The internet I miss</span></li>
+      </ul>
+    </nav>
     {% if collections.visiblePost.length == 1 %}
     {% set p = collections.visiblePost[0] %}
     <article class="single-post">

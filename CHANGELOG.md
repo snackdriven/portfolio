@@ -9,6 +9,9 @@ and numbered releases follow [Semantic Versioning](https://semver.org/spec/v2.0.
 
 ### Changed
 
+- Curate the log to sixteen listed posts: unlist six overlapping entries, publish the preserved horse essay, and revise the keyboard follow-up, tiny-TV essay and movie-bracket introduction. Preserve existing unlisted permalinks and add a selected-reading route.
+- Stage three unpublished editorial drafts about Playwright setup, release judgment and checking a synthetic scheduling evaluator outside the site build.
+
 - Lead the portfolio with hands-on QA and a Playwright infrastructure example, and align the social preview with the new focus.
 
 - Update the one-page resume to foreground hands-on testing, Playwright test infrastructure, and CI troubleshooting.
