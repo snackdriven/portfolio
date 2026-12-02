@@ -32,23 +32,29 @@
     isolation: isolate;
     background-color: #161140;
     background-image: url('/assets/horse-stars.svg');
-    background-size: 180px 180px;
+    background-size: 180px 240px;
     background-attachment: fixed;
     color: #21103c;
     font-family: var(--font-body);
   }
   /* The obvious repeat is part of the personal-homepage joke. */
-  [data-geocities="on"] body::before {
-    content: '';
+  [data-geocities="on"] .geo-sky {
     position: fixed;
     inset: 0;
     z-index: -1;
     pointer-events: none;
-    background-image: url('/assets/horse-star-glints.svg');
-    background-size: 180px 180px;
-    opacity: 1;
-    animation: geo-twinkle 2.4s ease-in-out infinite;
+    width: 100%;
+    height: 100%;
   }
+  [data-geocities="on"] .geo-star {
+    fill: #fff4b8;
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: geo-twinkle 3.1s linear infinite;
+  }
+  [data-geocities="on"] .geo-star:nth-child(2) { fill: #eee1ff; animation-duration: 4.3s; animation-delay: -1.7s; }
+  [data-geocities="on"] .geo-star:nth-child(3) { animation-duration: 3.7s; animation-delay: -2.6s; }
+  [data-geocities="on"] .geo-star:nth-child(4) { fill: #eee1ff; animation-duration: 5.1s; animation-delay: -.8s; }
   [data-geocities="on"] .shell { max-width: 980px; padding-top: 24px; }
   [data-geocities="on"] .topbar { display: none; }
   [data-geocities="on"] .post-layout {
@@ -106,8 +112,10 @@
   [data-geocities="on"] ::selection { background: #f3c5e0; color: #21103c; }
   @keyframes geo-shimmer { to { background-position: -200% 0; } }
   @keyframes geo-twinkle {
-    0%, 100% { opacity: .04; }
-    50% { opacity: 1; }
+    0%, 60%, 100% { opacity: .06; transform: scale(.65); }
+    68%, 78% { opacity: 1; transform: scale(1.25); }
+    73% { opacity: .4; transform: scale(.85); }
+    86% { opacity: .06; transform: scale(.65); }
   }
   @media (max-width: 600px) {
     [data-geocities="on"] .shell { padding: 12px 10px 32px; }
@@ -120,7 +128,7 @@
   }
   @media (prefers-reduced-motion: reduce) {
     [data-geocities="on"] .geo-rainbow,
-    [data-geocities="on"] body::before { animation: none; }
+    [data-geocities="on"] .geo-star { animation: none; }
   }
 }
 @media print {
