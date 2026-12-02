@@ -1,36 +1,38 @@
 ---
 title: "I spent a week staring at bands"
 date: 2026-07-03
+updated: 2026-12-02
 permalink: /the-keyboard-screen-was-the-easy-part.html
 tag: building
 read: 3
-excerpt: "Chapter two of the keyboard screen. I spent a week staring at bands so I could stare at bands."
-description: "Chapter two of the keyboard screen. I spent a week staring at bands so I could stare at bands."
+excerpt: "Every image block was acknowledged. My keyboard kept showing last week's picture."
+description: "Every image block was acknowledged. My keyboard kept showing last week's picture."
 ogtitle: "I spent a week staring at bands · snackdriven.com"
-hidden: true
+editCredit: "Editorial revision by Codex (GPT-6 AI agent), December 2, 2026."
 ---
-<p class="lead">Okay, so. <a href="/i-reverse-engineered-the-screen-on-an-impulse-keyboard.html">Last time</a> I cracked the little screen on my keyboard and put a 12-hour clock and a spinning pink skull on it, and I called that the end of the story. It was the tutorial level. What I actually wanted crept in afterward: the whole keyboard made mine, not just pixels on a screen. Recolor the factory rainbow to my own colors, keep the screen while I did it, and put something worth looking at on it, like whatever&rsquo;s playing. That took a week. This is the messy part I skipped over.</p>
+<p class="lead">The keyboard acknowledged all 549 blocks of the new picture, then kept showing last week&rsquo;s. I had album art, a track title and a progress bar ready for its tiny screen. The transfer log thought we were finished.</p>
 
-The first thing I learned is that building the workbench is its own project. Claude and I built a little browser app, al80-studio, that drives the screen from a tab and cracked the lighting protocol, so I could bend the factory rainbow into a palette I chose. Same arrangement as last time: Claude writes confident code fast, and I find out on the actual keyboard whether it was right. Set a value, read it back, and the keyboard repeats it with a confirmation byte on top. That part, at least, never lied to me.
+<a href="/i-reverse-engineered-the-screen-on-an-impulse-keyboard.html">The first round</a> got me a 12-hour clock and a spinning pink skull. After that I wanted whatever was playing on Spotify. Claude handled the implementation; I kept putting it on the actual keyboard and reporting what happened. The browser controls became <a href="https://snackdriven.github.io/al80-studio/">AL80 Studio</a>. Getting a fresh picture to stay on the device took longer.
 
-Then I got greedy.
+First came the stripes. Photos had red and blue horizontal bands, and Claude found documentation for a related keyboard that stored pixels in columns. It changed the order. The photo came out sideways. That was a useful result, if an ugly one: the borrowed explanation did not fit this screen.
 
-I wanted the recolor to live on the keyboard, not in a browser tab I have to remember to open. So we pulled the vendor&rsquo;s firmware apart and compiled our own. Keys, per-key lighting, a full editable keymap, all built clean and working. One problem, and it&rsquo;s the whole reason I bought this keyboard: the custom firmware can&rsquo;t light the screen. One physical pin pulls double duty as both an LED enable and a screen control line, and they can&rsquo;t both have it. Untangling which is which is a logic-analyzer job I haven&rsquo;t sat down for. So I have a lovely custom firmware that does everything except the one thing I care about.
+The transfer needed to wait for the keyboard&rsquo;s acknowledgment before sending the next block. Extra delays between those blocks made it worse in my tests. Waiting for the reply gave it the pacing it needed. The stripes cleared, but the old picture stayed.
 
-Then two dead ends, both the same shape of wrong, and both Claude&rsquo;s. It spent an evening hunting the firmware for a separate data wire to the side light bar, certain it was its own addressable strip. It isn&rsquo;t. The bar is three more LEDs on the same chip as the keys, and the real fix was three lines in a table. Same with the radio: it was sure a wireless keyboard had a hidden control channel we could drive everything through. It doesn&rsquo;t, it just carries keystrokes. Both detours, except the radio dig coughed up the exact math the keyboard uses to read its own battery, which none of us went looking for and I am absolutely going to use.
+This was a separate problem. All 549 blocks could be acknowledged while the display remained unchanged. Pressing the keyboard&rsquo;s physical picture-view shortcut brought up a picture, so the screen and view selection worked. It was still the old one. Another pass at the pixel math was answering the wrong question.
 
-And then the banding, which I&rsquo;ll be telling people about for a while. Photos came out striped, red and blue horizontal bands like a broken broadcast. Claude found a cousin keyboard online, same chip family, whose docs said it stored pixels column-first instead of in rows. Tidy. The banding was obviously that, it decided, and it built the fix and shipped it. I put it on the keyboard and the photo came out sideways, which proved the exact opposite: this screen stores pixels in rows like anything else, and column order was never the bug.
+The debug log eventually pinned down two changes. The setup sequence needed time to settle: 300 milliseconds after the announce packet and 30 after setup, before sending the image blocks. Those pauses belonged around setup. They were different from the extra gaps between data blocks that had made the banding worse. The earlier browser path had supplied enough spacing; the native path sent the setup packets back to back.
 
-The real bug was dumber, and I&rsquo;m fond of it. We were shoving the image at the screen faster than it could swallow, and it was quietly dropping bytes on the floor. Send a block, wait for the screen&rsquo;s one-byte acknowledgment, send the next. Flow control, the least glamorous thing in computing. And the twist: Claude got extra careful and added pacing delays between the blocks, and every time I tested it, it got worse. The screen doesn&rsquo;t want gaps, it wants the natural back-and-forth. We took the delays out and it cleaned up.
+Then there was the command at the end, added to show the picture. It advanced to the next stored picture instead. The fresh card would appear for half a second and get switched away again. We removed that command. I confirmed the new frame stayed on the keyboard.
 
-Which brings me to the wall that beat us longest. The now-playing card is built, album art and track and a progress bar rendered down to the 96 by 160 panel. (I called it 112 by 137 last post. Wrong about that too, turns out.) The frame writes perfectly: all 549 blocks acknowledged, in about a second. And the screen shows the old picture. It confirms every block and displays nothing new. There&rsquo;s a &ldquo;now actually show it&rdquo; step we&rsquo;re either not sending or sending a beat too early.
+The panel is 96 by 160. I had called it 112 by 137 in the first post; both work out to about thirty thousand bytes at sixteen-bit color, which helped the wrong dimensions survive longer than they deserved. A transfer size can be right while the picture is wrong. This project was generous with examples.
 
-A beat too early was the right instinct, but the thing that actually cracked it was me at the keyboard, pressing the physical button that&rsquo;s supposed to show a picture. It showed one. Last week&rsquo;s, not the frame we&rsquo;d just written. So the write was landing somewhere the screen wasn&rsquo;t looking, and it was never about the pixels. Timing again, same as the flow control.
+<figure class="post-figure">
+  <img src="/assets/blog/al80-nowplaying-preview.png" width="288" height="480" loading="lazy" alt="Rendered now-playing card with Daft Punk's Get Lucky artwork, track title and progress.">
+  <figcaption>The renderer&rsquo;s saved now-playing preview, not a photograph of the keyboard. The physical display needed its own check.</figcaption>
+</figure>
 
-The setup packet we&rsquo;d been treating as a header is the command that shows the picture. It tells the screen to commit the buffer to the glass, and it needs a moment to do it: a pause after the announce, a shorter one after the setup, and the commit takes. The native code fired the two back to back with no gap, so the picture sat in a scratch buffer, acknowledged and never committed, while the screen kept showing the last one it finished. The browser had shown a fresh frame earlier only because that path happened to pace the two packets. The rewrite didn&rsquo;t. We&rsquo;d had the fix and thrown it out, then spent days looking for it somewhere else.
+There were other detours that week, including a custom-firmware experiment that could not drive the screen. They can keep their own notes. For this fix, the useful record is much shorter: wait in the right places, let each block get its reply, and stop switching away from the result.
 
-Then the last twist, and it fits this post a little too well. The final command in the sequence, the one we&rsquo;d added to switch to the picture view and show the card, doesn&rsquo;t mean show the card. It means advance to the next stored picture. So every time the frame committed and appeared, that line flipped straight past it to an older slot. That was the half-second flash I kept catching out of the corner of my eye, the picture arriving and leaving on the same breath. The last step, quietly undoing the thing it was there to finish. We deleted the line and it held.
+The <a href="/portfolio/projects/al80-studio.html">case study</a> separates the browser preview, protocol checks and on-device confirmation. The <a href="https://github.com/snackdriven/al80-studio/blob/main/host/nowplaying-display-debug.md">debug log</a> keeps the discarded theories too.
 
-By the end the pattern was the same one from last time. Claude was confident and wrong, over and over, and my whole job was putting each theory on the real keyboard to watch it fall apart. Column-first, the phantom light strip, the secret radio channel, the safety delays: every one sounded certain. Every one lost to the hardware.
-
-So, whew. For a week the keyboard kept showing me last week&rsquo;s picture. Now it shows me this one, cover art and all, after Claude burned three logins guessing at Spotify&rsquo;s auth flow and I made it go read the actual docs. The whole fix, after all of that, was two pauses and one deleted line. Anyway. I spent a week staring at bands so I could stare at bands.
+I spent a week staring at bands so I could stare at bands.

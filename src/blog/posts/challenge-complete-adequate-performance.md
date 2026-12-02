@@ -3,6 +3,7 @@ title: "Challenge complete. Adequate performance."
 date: 2026-10-29
 permalink: /challenge-complete-adequate-performance.html
 tag: tooling
+hidden: true
 read: 3
 excerpt: "In November 2025, I built a QA dashboard that awarded experience points for regulatory denial letters. Even then, the fifth coach personality was a mute button."
 description: "In November 2025, I built a QA dashboard that awarded experience points for regulatory denial letters. Even then, the fifth coach personality was a mute button."

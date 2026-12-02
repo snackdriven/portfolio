@@ -1,18 +1,33 @@
 ---
 title: "Everything I build looks like a tiny TV"
 date: 2026-05-29
+updated: 2026-12-02
 permalink: /everything-i-build-looks-like-a-tiny-tv.html
 tag: design
-hidden: true
-read: 1
-excerpt: "I have a type, and the type is 'terminal program that looks like broadcast gear."
-description: "I have a type, and the type is 'terminal program that looks like broadcast gear."
+read: 2
+excerpt: "My mood journal has reception problems on purpose. Static is a valid answer."
+description: "My mood journal has reception problems on purpose. Static is a valid answer."
 ogtitle: "Everything I build looks like a tiny TV · snackdriven.com"
+editCredit: "Editorial revision by Codex (GPT-6 AI agent), December 2, 2026."
 ---
-<p class="lead">I have a type, and the type is &ldquo;terminal program that looks like broadcast gear.&rdquo; radar tells me what to work on. dial is a CRT-flavored mood journal that used to be called poppy. The statusline is basically a TV guide for my day. Muted palette, runs in a terminal, and one rule I will die on: resizing the window changes the whitespace, never the content. Nothing reflows. It breathes wider.</p>
+<p class="lead">I have a type, and the type is &ldquo;terminal program that looks like broadcast gear.&rdquo; Radar tells me what to work on. Dial is a CRT-flavored journal that used to be called Poppy. The statusline is basically a TV guide for my day.</p>
 
-poppy is where I stopped forcing a metaphor onto a screen. The first version drew color bars everywhere, for every mood, because color bars are what a broken TV shows. Looked great in the mockup, read as noise in the render. Real TVs don&rsquo;t do one thing. So now each channel speaks its own dialect: fuzzy moods are snow, spent ones are the color bars, a good locked-in one is a clean picture in its own color.
+Poppy is where I stopped forcing a metaphor onto a screen. The first version drew color bars for every mood, because color bars are what a broken TV shows. Looked great in the mockup, read as noise in the render. Real TVs don&rsquo;t do one thing. Fuzzy moods became snow, spent ones got the color bars, and a good locked-in one got a clean picture in its own color.
 
-The dumbest and most beloved piece is narrator. Every terminal I open gets a name for the day from a rotating cast. Today&rsquo;s an Office day, so my terminals are Michael and Pam and, briefly, two Tobys. 187 names, 22 themes, a signature emoji each. Its entire function is that I can ask &ldquo;what&rsquo;s Dwight doing&rdquo; and mean a specific terminal. Completely unnecessary. Not giving it up.
+That made the metaphor useful. A numbered mood scale asks me for an answer I may not have. In <a href="https://github.com/snackdriven/dial">Dial</a>, I tune until I recognize the picture. &ldquo;Can&rsquo;t tell&rdquo; has a channel too. I wanted to leave that answer alone instead of treating it as missing data.
 
-None of this is faster on a spreadsheet. It makes eight hours of healthcare QA feel like running a small, underfunded TV station, which is a nicer thing to do for eight hours.
+The channel guide gives the rest of the app the same vocabulary:
+
+<pre><code>Now Playing   today's picture
+Tune In       log a reading, including "can't tell"
+Tape          write while the rest of the set dims
+Queue         tasks, on-air and off-air
+The Set       settings</code></pre>
+
+The names amused me, but the behavior mattered more. Tape dims the rest of the set while I write. Neglected tasks fade rather than building a red wall of overdue things. I directed the AI-assisted implementation around those choices.
+
+I also spent a lot of time insisting that resizing these little terminal layouts should change the whitespace rather than shuffle everything I was looking at. I wanted to keep my place when I made the window wider.
+
+Then there&rsquo;s Narrator, which gives my terminals names from a rotating cast so I can ask &ldquo;what&rsquo;s Dwight doing?&rdquo; and mean a particular session. An Office day briefly produced two Tobys. The naming needed a fix; the cast stayed.
+
+None of this makes eight hours of healthcare QA into a different job. It makes the desk feel like a small, underfunded TV station, which is a nicer place to spend them.

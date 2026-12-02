@@ -3,6 +3,7 @@ title: "Friends-locked (even from me)"
 date: 2026-10-28
 permalink: /friends-locked-even-from-me.html
 tag: building
+hidden: true
 read: 2
 excerpt: "I moved twenty-two years of journals into one app. It's not what it looks like, I swear."
 description: "I moved twenty-two years of journals into one app. It's not what it looks like, I swear."

@@ -3,6 +3,7 @@ title: "Dictated, not read"
 date: 2026-10-27
 permalink: /dictated-not-read.html
 tag: building
+hidden: true
 read: 2
 excerpt: "Six months from four fictional roommates in a FastAPI chat tab to a silent collector with a subpoena."
 description: "Six months from four fictional roommates in a FastAPI chat tab to a silent collector with a subpoena."

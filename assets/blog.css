@@ -61,6 +61,11 @@ blockquote p { color: var(--muted); }
 blockquote > :last-child { margin-bottom: 0; }
 hr { border: 0; border-top: 1px solid var(--border); margin: 40px 0; }
 .post-figure { max-width: 420px; margin: 32px auto; }
+.selected-writing { margin-bottom: 32px; padding-bottom: 24px; border-bottom: 1px solid var(--border); }
+.selected-writing h2 { font-size: 1rem; margin: 0 0 12px; }
+.selected-writing ul { list-style: none; margin: 0; padding: 0; }
+.selected-writing li { margin: 8px 0; line-height: 1.65; }
+.selected-writing span { color: var(--muted); font-size: .85rem; }
 .post-figure a { display: block; text-decoration: none; }
 .post-figure img { display: block; max-width: 100%; height: auto; border: 1px solid var(--border); border-radius: 4px; }
 .post-figure figcaption { margin-top: 12px; color: var(--muted); font-size: .83rem; line-height: 1.65; }
