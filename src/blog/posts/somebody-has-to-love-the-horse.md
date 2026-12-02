@@ -3,6 +3,7 @@ title: "Somebody has to love the horse"
 date: 2026-12-02
 permalink: /somebody-has-to-love-the-horse.html
 tag: reflection
+geocities: true
 read: 4
 excerpt: "StumbleUpon had one button and total confidence in you. My calendar was none of its business."
 description: "StumbleUpon had one button and total confidence in you. My calendar was none of its business."

@@ -74,6 +74,8 @@ and numbered releases follow [Semantic Versioning](https://semver.org/spec/v2.0.
 
 ### Added
 
+- Add an optional GeoCities horse-shrine mode to the Horse essay, with a reversible page toggle, pixel horses, visibly repeating twinkling star tiles and a decorative bottom counter.
+
 - Publish "Permission is not proof", a short post on keeping what an agent was allowed to do separate from what actually changed.
 
 - Paging Dr. Placebo case study on checking scheduling-agent claims against saved state, with synthetic-data and harness-only limits.
