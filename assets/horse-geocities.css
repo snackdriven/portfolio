@@ -12,7 +12,10 @@
   text-underline-offset: .18em;
   cursor: pointer;
 }
-.geo-toggle:hover { text-decoration-style: solid; }
+.geo-toggle:hover {
+  text-decoration-style: solid;
+  cursor: url('/assets/horse-wand-cursor.svg') 8 1, pointer;
+}
 .geo-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 
 @media screen {
@@ -78,8 +81,12 @@
   [data-geocities="on"] article a:visited { color: #71358e; }
   [data-geocities="on"] .geo-guestbook { text-align: center; margin-top: 36px; }
   [data-geocities="on"] .geo-guestbook p { font-family: var(--font-body); }
-  [data-geocities="on"] .geo-counter { display: inline-block; padding: 3px 12px; border: 4px inset #c5bacd; background: #151018; color: #c1f5ad; font: bold 26px/1.25 'Courier New', monospace; letter-spacing: .16em; }
-  [data-geocities="on"] .geo-counter-note { margin: 8px 0 24px; font-size: .76rem; color: #554268; }
+  [data-geocities="on"] .geo-guestbook-row { display: flex; align-items: center; justify-content: center; gap: 24px; }
+  [data-geocities="on"] .geo-guest { flex: 0 0 140px; }
+  [data-geocities="on"] .geo-guest img { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+  [data-geocities="on"] .geo-guestbook-details { max-width: 260px; min-width: 0; }
+  [data-geocities="on"] .geo-counter { display: block; width: fit-content; margin: 0 auto 20px; padding: 5px 8px; border: 4px inset #c5bacd; background: #151018; color: #c1f5ad; }
+  [data-geocities="on"] .geo-counter img { display: block; height: 32px; width: auto; max-width: 100%; }
   [data-geocities="on"] .geo-mail { display: inline-block; padding: 8px 14px; font: bold 1rem/1.4 var(--font-body); }
   [data-geocities="on"] .geo-mail span { font-size: .8em; font-weight: normal; }
   [data-geocities="on"] .geo-badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 24px; }
@@ -101,10 +108,16 @@
     [data-geocities="on"] .geo-address { font-size: .76rem; }
     [data-geocities="on"] .geo-horse-parade { gap: 2px; }
     [data-geocities="on"] .geo-horse-parade img { width: 60px; }
+    [data-geocities="on"] .geo-guestbook-row { gap: 12px; }
+    [data-geocities="on"] .geo-guest { flex-basis: 100px; }
   }
   @media (prefers-reduced-motion: reduce) {
     [data-geocities="on"] .geo-rainbow { animation: none; }
     [data-geocities="on"] body { background-image: url('/assets/horse-stars-still.png'); }
+  }
+  @media (max-width: 400px) {
+    [data-geocities="on"] .geo-guestbook-row { gap: 8px; }
+    [data-geocities="on"] .geo-guest { flex-basis: 80px; }
   }
 }
 @media print {
