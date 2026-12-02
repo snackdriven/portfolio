@@ -8,7 +8,6 @@ read: 1
 excerpt: "Seventy Disney and Pixar movies, and eventually you have to choose between Beauty and the Beast and The Emperor's New Groove."
 description: "Seventy Disney and Pixar movies, and eventually you have to choose between Beauty and the Beast and The Emperor's New Groove."
 ogtitle: "I settled the Disney question with a bracket · snackdriven.com"
-editCredit: "Editorial revision by Codex (GPT-6 AI agent), December 2, 2026."
 ---
 <p class="lead">At some point I decided the only honest way to rank 70 Disney and Pixar movies was a single-elimination bracket. Sixty-nine decisions where you pick one film and then sit with what you&rsquo;ve done. The tagline is &ldquo;No good choices,&rdquo; which is both the marketing and a warning.</p>
 

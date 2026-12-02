@@ -7,7 +7,6 @@ read: 4
 excerpt: "StumbleUpon had one button and total confidence in you. My calendar was none of its business."
 description: "StumbleUpon had one button and total confidence in you. My calendar was none of its business."
 ogtitle: "Somebody has to love the horse · snackdriven.com"
-editCredit: "Light editorial revision by Codex (GPT-6 AI agent), December 2, 2026."
 ---
 <p class="lead">StumbleUpon had one button and total confidence in you.</p>
 
