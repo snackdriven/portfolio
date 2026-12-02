@@ -74,7 +74,7 @@ and numbered releases follow [Semantic Versioning](https://semver.org/spec/v2.0.
 
 ### Added
 
-- Add an optional GeoCities horse-shrine mode to the Horse essay, toggled by the essay's own GeoCities mention, with pixel horses, visibly repeating twinkling star tiles and a decorative bottom counter.
+- Add an optional GeoCities horse-shrine mode to the Horse essay, toggled by the essay's own GeoCities mention, with pixel horses, a text-free blinking-star GIF tiled at 3:4, a still background for reduced motion and a decorative bottom counter.
 
 - Publish "Permission is not proof", a short post on keeping what an agent was allowed to do separate from what actually changed.
 

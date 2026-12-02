@@ -30,24 +30,12 @@
   }
   [data-geocities="on"] body {
     isolation: isolate;
-    background-color: #161140;
-    background-image: url('/assets/horse-stars.svg');
-    background-size: 180px 180px;
+    background-color: #000;
+    background-image: url('/assets/horse-stars.gif');
+    background-size: 375px 500px;
     background-attachment: fixed;
     color: #21103c;
     font-family: var(--font-body);
-  }
-  /* The obvious repeat is part of the personal-homepage joke. */
-  [data-geocities="on"] body::before {
-    content: '';
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
-    background-image: url('/assets/horse-star-glints.svg');
-    background-size: 180px 180px;
-    opacity: 1;
-    animation: geo-twinkle 2.4s ease-in-out infinite;
   }
   [data-geocities="on"] .shell { max-width: 980px; padding-top: 24px; }
   [data-geocities="on"] .topbar { display: none; }
@@ -105,10 +93,6 @@
   [data-geocities="on"] .site-footer a { color: #d9c5ff; }
   [data-geocities="on"] ::selection { background: #f3c5e0; color: #21103c; }
   @keyframes geo-shimmer { to { background-position: -200% 0; } }
-  @keyframes geo-twinkle {
-    0%, 100% { opacity: .04; }
-    50% { opacity: 1; }
-  }
   @media (max-width: 600px) {
     [data-geocities="on"] .shell { padding: 12px 10px 32px; }
     [data-geocities="on"] .post-layout { padding: 18px 18px 28px; border-width: 5px; box-shadow: 4px 4px 0 #090825; }
@@ -119,8 +103,8 @@
     [data-geocities="on"] .geo-horse-parade img { width: 60px; }
   }
   @media (prefers-reduced-motion: reduce) {
-    [data-geocities="on"] .geo-rainbow,
-    [data-geocities="on"] body::before { animation: none; }
+    [data-geocities="on"] .geo-rainbow { animation: none; }
+    [data-geocities="on"] body { background-image: url('/assets/horse-stars-still.png'); }
   }
 }
 @media print {
