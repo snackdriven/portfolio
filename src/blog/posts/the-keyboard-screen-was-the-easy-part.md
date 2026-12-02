@@ -8,7 +8,6 @@ read: 3
 excerpt: "Every image block was acknowledged. My keyboard kept showing last week's picture."
 description: "Every image block was acknowledged. My keyboard kept showing last week's picture."
 ogtitle: "I spent a week staring at bands · snackdriven.com"
-editCredit: "Editorial revision by Codex (GPT-6 AI agent), December 2, 2026."
 ---
 <p class="lead">The keyboard acknowledged all 549 blocks of the new picture, then kept showing last week&rsquo;s. I had album art, a track title and a progress bar ready for its tiny screen. The transfer log thought we were finished.</p>
 

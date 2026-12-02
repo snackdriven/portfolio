@@ -8,7 +8,6 @@ read: 2
 excerpt: "My mood journal has reception problems on purpose. Static is a valid answer."
 description: "My mood journal has reception problems on purpose. Static is a valid answer."
 ogtitle: "Everything I build looks like a tiny TV · snackdriven.com"
-editCredit: "Editorial revision by Codex (GPT-6 AI agent), December 2, 2026."
 ---
 <p class="lead">I have a type, and the type is &ldquo;terminal program that looks like broadcast gear.&rdquo; Radar tells me what to work on. Dial is a CRT-flavored journal that used to be called Poppy. The statusline is basically a TV guide for my day.</p>
 

@@ -9,6 +9,8 @@ and numbered releases follow [Semantic Versioning](https://semver.org/spec/v2.0.
 
 ### Changed
 
+- Remove assistant publication and editorial credits from blog articles.
+
 - Lightly edit the horse essay's visitor-counter paragraph and closing passages, framing nostalgia as personal recollection and reducing repeated door imagery.
 
 - Curate the log to sixteen listed posts: unlist six overlapping entries, publish the preserved horse essay, and revise the keyboard follow-up, tiny-TV essay and movie-bracket introduction. Preserve existing unlisted permalinks and add a selected-reading route.
