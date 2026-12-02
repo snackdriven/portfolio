@@ -9,6 +9,8 @@ and numbered releases follow [Semantic Versioning](https://semver.org/spec/v2.0.
 
 ### Changed
 
+- Tighten the Horse essay's repeated feed critique, folding the trailer-drop passage into the personal-newspaper paragraph and shortening the AOL comparison.
+
 - Remove assistant publication and editorial credits from blog articles.
 
 - Lightly edit the horse essay's visitor-counter paragraph and closing passages, framing nostalgia as personal recollection and reducing repeated door imagery.

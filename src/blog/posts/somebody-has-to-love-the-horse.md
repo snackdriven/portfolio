@@ -4,7 +4,7 @@ date: 2026-12-02
 permalink: /somebody-has-to-love-the-horse.html
 tag: reflection
 geocities: true
-read: 4
+read: 3
 excerpt: "StumbleUpon had one button and total confidence in you. My calendar was none of its business."
 description: "StumbleUpon had one button and total confidence in you. My calendar was none of its business."
 ogtitle: "Somebody has to love the horse · snackdriven.com"
@@ -21,12 +21,10 @@ StumbleUpon trusted the click. The entire product was <i>you might like this, an
 
 It felt infinite, and the infinite part was people. Every page implied a maker: somebody home, mid-project, delighted you'd shown up. I don't remember wondering whether a page had enough views to justify existing. The counters felt like a record of guests. <i>People were here</i>. When one ticked up, it was a wave from a stranger. And then they signed the guestbook, because of course there was a guestbook. I miss seeing that number and thinking about who had visited, before I learned to read it as an audience somebody could sell.
 
-Everything since has been the opposite bet. The modern feed doesn't want me to find things; it wants me to <i>stay</i>. Five websites wearing different hats, each one a slot machine calibrated to my worst fifteen minutes of the day. I built the exact machine I supposedly wanted: an AI-curated personal newspaper, in my own house. This week I caught it serving me trailer drops and what amounted to calendar invitations, and I stood there in my own kitchen feeling homesick for a button from 2009.
+The modern feed wants me to <i>stay</i>. I built the exact machine I supposedly wanted: an AI-curated personal newspaper, in my own house. This week I caught it serving me trailer drops and what amounted to calendar invitations. Obligations wearing a fun hat. I stood there in my own kitchen feeling homesick for a button from 2009.
 
 AI, weirdly, is the first thing since that has felt like the early days: everyone a beginner again, building strange little things at 2am for no defensible reason, figuring out the new wild west in public. I live in that energy; half my repo pile is it. But the stumble feeling needs a human on the other end of the door. A machine can be the button. It can't be the horse shrine. Somebody has to love the horse.
 
-A trailer drop is not a discovery, and a listing is not a find. They're obligations wearing a fun hat: decide, schedule, commit. StumbleUpon never wanted a decision out of me. It wanted thirty seconds of curiosity and it paid me back in abandoned malls.
-
-I don't think the wandering internet died of natural causes. I think it got bought, optimized, and consolidated by people who wanted to keep the traffic for themselves. Everything feels like an AOL home page now. We escaped AOL for the open web, where anyone could bolt a weird little page together and strangers would actually find it, and then the whole internet quietly rebuilt AOL with better fonts: safe zones, branded everything, one sandbox with the edges sanded off. The playground stuff is still out there, the mall guy's grandchildren are on some subdomain somewhere, but it's buried now. Finding it used to feel like the default. Now it takes work. And the button that trusted me to be curious is gone, and I don't see much incentive for the big platforms to bring it back.
+We escaped AOL for an open web where anyone could bolt a weird little page together and strangers would find it. These days it feels like AOL with better fonts. The playground stuff is still out there; the mall guy's grandchildren are on some subdomain somewhere. Finding it used to feel like the default. Now it takes work.
 
 So I do it by hand now. Half my own projects come from wanting to find something again: a horror tracker for the movie I forgot I wanted to see, a collection of small fascinations searchable by color and vibe. Small, single-purpose, sends you somewhere. I'm using AI to help build them. I don't know how we get the vastness back, or if we do. I just know the internet was supposed to be weird and random and fun. It's worth trying to make it that way again. One small strange page at a time.
