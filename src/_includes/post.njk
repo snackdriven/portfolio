@@ -4,6 +4,7 @@ layout: base.njk
 <article class="layout post-layout">
   <header class="post-header">
     <a class="post-back" href="/">&larr; Back to the log</a>
+    {% if geocities %}{% include "horse-geocities.njk" %}{% endif %}
     <div class="post-meta">
       <span>{{ date | ymd }}</span>
       {% if updated %}<span>updated {{ updated | ymd }}</span>{% endif %}
@@ -17,6 +18,17 @@ layout: base.njk
     <div class="post-content">
     {{ content | safe }}
     </div>
+    {% if geocities %}
+    <aside class="geo-guestbook geo-only" aria-label="A little old-web ephemera">
+      <div class="geo-rainbow" aria-hidden="true"></div>
+      <p>This page has a horse. That is the whole reason.</p>
+      <div class="geo-counter" aria-label="Decorative visitor counter: 000041">000041</div>
+      <p class="geo-counter-note">A little counter for old times&rsquo; sake. Still stuck at 000041.</p>
+      <a class="geo-mail" href="mailto:kayla@snackdriven.com?subject=Hello%20from%20the%20horse%20page">Sign my guestbook <span>(by email)</span></a>
+      <div class="geo-badges" aria-hidden="true"><span>Best viewed<br>with a horse</span><span>Personal<br>homepage</span><span>Always under<br>construction</span></div>
+      <div class="geo-rainbow" aria-hidden="true"></div>
+    </aside>
+    {% endif %}
     <div class="post-endmark" aria-hidden="true">
       <span class="endmark-line"></span>
       <img class="endmark-candy" src="/assets/brand/candy-sweet.svg" width="28" height="28" alt="">

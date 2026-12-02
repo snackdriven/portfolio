@@ -41,6 +41,10 @@
 {% endif %}
 <link rel="stylesheet" href="/assets/brand/component-appearance-tokens.css">
 <link rel="stylesheet" href="/assets/brand-v2.css">
+{% if geocities %}
+<link rel="stylesheet" href="/assets/horse-geocities.css">
+<script defer src="/assets/horse-geocities.js"></script>
+{% endif %}
 </head>
 <body class="{% if isPost %}blog-post{% elif page.url == '/' %}blog-index{% else %}blog-page{% endif %}">
 <a href="#main-content" class="skip-link">Skip to content</a>
