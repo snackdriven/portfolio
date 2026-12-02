@@ -85,8 +85,8 @@
   [data-geocities="on"] .geo-guest { flex: 0 0 140px; }
   [data-geocities="on"] .geo-guest img { display: block; width: 100%; height: auto; image-rendering: pixelated; }
   [data-geocities="on"] .geo-guestbook-details { max-width: 260px; min-width: 0; }
-  [data-geocities="on"] .geo-counter { display: block; width: fit-content; margin: 0 auto 20px; padding: 5px 8px; border: 4px inset #c5bacd; background: #151018; color: #c1f5ad; }
-  [data-geocities="on"] .geo-counter img { display: block; height: 32px; width: auto; max-width: 100%; }
+  [data-geocities="on"] .geo-counter { display: block; width: fit-content; margin: 0 auto 20px; padding: 3px 12px; border: 4px inset #c5bacd; background: #151018; color: #c1f5ad; }
+  [data-geocities="on"] .geo-counter img { display: block; width: 126px; height: 26px; image-rendering: pixelated; }
   [data-geocities="on"] .geo-mail { display: inline-block; padding: 8px 14px; font: bold 1rem/1.4 var(--font-body); }
   [data-geocities="on"] .geo-mail span { font-size: .8em; font-weight: normal; }
   [data-geocities="on"] .geo-badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 24px; }
