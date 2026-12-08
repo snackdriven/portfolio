@@ -9,6 +9,8 @@ and numbered releases follow [Semantic Versioning](https://semver.org/spec/v2.0.
 
 ### Changed
 
+- Link the Amanda homepage preview to Kayla's complete three-page PDF capture.
+
 - Crop the Horse essay's Amanda homepage preview around its title and guestbook links, retaining a full-size capture and explicit archive link.
 
 - Tighten the Horse essay's repeated feed critique, folding the trailer-drop passage into the personal-newspaper paragraph and shortening the AOL comparison.
