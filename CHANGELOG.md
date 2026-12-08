@@ -76,6 +76,8 @@ and numbered releases follow [Semantic Versioning](https://semver.org/spec/v2.0.
 
 ### Added
 
+- Publish "The cat is the interface," an essay about KuroCat, agent progress and password privacy, with project images and source links.
+
 - Add "In defense of enjoying things", a personal film essay with verified interview links and captioned local images.
 
 - Add an optional GeoCities horse-shrine mode to the Horse essay, toggled by the essay's own GeoCities mention, with pixel horses, a text-free blinking-star GIF tiled at 3:4, reduced-motion stills, a shared page-visit counter starting at 13, an animated guest beside the guestbook and a magic-wand hover cursor on the toggle.
