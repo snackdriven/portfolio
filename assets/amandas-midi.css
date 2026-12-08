@@ -1,0 +1,24 @@
+:root { color-scheme: light; }
+body { margin: 0; background: #006600; color: #ffff99; font: 17px/1.5 'Times New Roman', serif; }
+main { max-width: 440px; margin: 0 auto; padding: 20px 16px 28px; text-align: center; }
+h1 { font-size: 2rem; margin: 0 0 12px; }
+a, #midi-playlist button { color: #99ccff; text-decoration: underline; }
+a:visited { color: #ccff99; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: default; }
+button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid #ffff99; outline-offset: 3px; }
+.controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; }
+.controls button { background: #ddd; color: #000080; border: 3px outset #eee; padding: 3px 10px; }
+.controls button:active { border-style: inset; }
+.controls label { display: flex; align-items: center; gap: 6px; }
+input { max-width: 110px; }
+#midi-status { min-height: 1.5em; margin: 12px 0; }
+#midi-playlist { list-style: none; padding: 0; margin: 20px 0; }
+#midi-playlist li { margin: 6px 0; }
+#midi-playlist button { display: inline; min-height: 32px; margin: 0; padding: 0 4px; border: 0; background: none; font-size: 1.1rem; font-weight: bold; }
+#midi-playlist button[aria-current="true"] { color: #ffff99; }
+#midi-playlist span { font-size: .9rem; }
+.midi-download { display: inline-block; padding: 4px; margin-left: 4px; font-size: .8rem; }
+.footnote { font-size: .8rem; }
+hr { border: 0; border-top: 1px solid #ffff99; }

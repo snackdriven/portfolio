@@ -23,7 +23,7 @@ Somewhere out there was a <span class="geo-trigger">GeoCities page</span> that e
 
 <figure class="post-figure">
   <a href="/assets/blog/amandas-horsey-page.png" aria-label="View the full-size capture of Amanda's Horsey Page"><img src="/assets/blog/amandas-horsey-page-detail.png" width="1144" height="756" loading="lazy" alt="Amanda's Horsey Page: two horses flank the title above blue links to a horse quiz, awards and a guestbook, all on a green tiled horse background."></a>
-  <figcaption>Amanda&rsquo;s Horsey Page. <a href="/assets/blog/amandas-horsey-page.png">View full-size capture</a> &middot; <a href="https://www.oocities.org/sixblue/index.html">Visit the archived page at ooCities</a>.</figcaption>
+  <figcaption>Amanda&rsquo;s Horsey Page. I added the horses before I found Amanda&rsquo;s page. The horses spoke through me.<br><a href="/assets/blog/amandas-horsey-page.png">View full-size capture</a> &middot; <a href="https://www.oocities.org/sixblue/index.html">Visit the archived page at ooCities</a>.<br><a class="midi-launcher" href="/amandas-midi.html">MIDI Music</a></figcaption>
 </figure>
 
 It shut down in 2018, after sixteen years, and we all got herded toward Mix: the same idea, after a branding department and a growth team got to it. It was not the same idea. I did not migrate. I just lost the button.
