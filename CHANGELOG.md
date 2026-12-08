@@ -76,6 +76,8 @@ and numbered releases follow [Semantic Versioning](https://semver.org/spec/v2.0.
 
 ### Added
 
+- Add a period StumbleUpon toolbar screenshot and Kayla's capture of Amanda's Horsey Page to the Horse essay.
+
 - Publish "The cat is the interface," an essay about KuroCat, agent progress and password privacy, with project images and source links.
 
 - Add "In defense of enjoying things", a personal film essay with verified interview links and captioned local images.
