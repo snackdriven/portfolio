@@ -22,8 +22,8 @@ You told it what you were into. The weirder the better; it had categories for th
 Somewhere out there was a <span class="geo-trigger">GeoCities page</span> that existed for one reason: somebody loved a horse. They learned HTML for it: tiled background, visitor counter at 000041, a guestbook. Not for an audience or money. The shrine had to exist, and they were the one who loved the horse that much. StumbleUpon was a machine for landing in places like that and just <i>being</i> there for a minute. No sidebar clawing at you, and no "you might also like." A stranger's devotion, rendered in Comic Sans, and then the button again whenever you were ready.
 
 <figure class="post-figure">
-  <a href="/assets/blog/amandas-horsey-page.png"><img src="/assets/blog/amandas-horsey-page.png" width="1224" height="1584" loading="lazy" alt="Amanda's Horsey Page: two horses flank the title above blue links to a horse quiz, awards and a guestbook, all on a green tiled horse background."></a>
-  <figcaption><a href="https://www.oocities.org/sixblue/index.html">Amanda&rsquo;s Horsey Page, preserved by ooCities.</a> Guestbook, horse quiz, awards and all.</figcaption>
+  <a href="/assets/blog/amandas-horsey-page.png" aria-label="View the full-size capture of Amanda's Horsey Page"><img src="/assets/blog/amandas-horsey-page-detail.png" width="1144" height="756" loading="lazy" alt="Amanda's Horsey Page: two horses flank the title above blue links to a horse quiz, awards and a guestbook, all on a green tiled horse background."></a>
+  <figcaption>Amanda&rsquo;s Horsey Page. <a href="/assets/blog/amandas-horsey-page.png">View full-size capture</a> &middot; <a href="https://www.oocities.org/sixblue/index.html">Visit the archived page at ooCities</a>.</figcaption>
 </figure>
 
 It shut down in 2018, after sixteen years, and we all got herded toward Mix: the same idea, after a branding department and a growth team got to it. It was not the same idea. I did not migrate. I just lost the button.
