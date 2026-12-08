@@ -15,8 +15,8 @@ ogtitle: "Somebody has to love the horse · snackdriven.com"
 You told it what you were into. The weirder the better; it had categories for things I have never seen a dropdown admit to since. Then you hit Stumble and it handed you a page. Not a feed. A <i>page</i>, somebody's whole little corner: a guy who'd photographed every abandoned mall in Ohio, a recipe blog with strong opinions, a flash game, a physics demo, an essay by a stranger that rearranged something in your head. Thumbs up, thumbs down, hit the button again. It never asked what I was going to buy. My calendar was none of its business.
 
 <figure class="post-figure">
-  <a href="/assets/blog/stumbleupon-safari-toolbar.webp"><img src="/assets/blog/stumbleupon-safari-toolbar.webp" width="450" height="225" loading="lazy" alt="StumbleUpon's green Stumble button and I like this control in a Safari browser toolbar."></a>
-  <figcaption>The button. <a href="https://www.labnol.org/internet/favorites/discover-great-websites-opera-safari-without-installing-stumbleupon-toolbar/2275">Screenshot from Digital Inspiration, February 2008.</a></figcaption>
+  <a href="/assets/blog/stumbleupon-chrome-toolbar.png"><img src="/assets/blog/stumbleupon-chrome-toolbar.png" width="485" height="145" loading="lazy" alt="The StumbleUpon toolbar in an old Chrome window on a Mac, with Stumble, I like it and Share buttons."></a>
+  <figcaption>The button. StumbleUpon in Chrome.</figcaption>
 </figure>
 
 Somewhere out there was a <span class="geo-trigger">GeoCities page</span> that existed for one reason: somebody loved a horse. They learned HTML for it: tiled background, visitor counter at 000041, a guestbook. Not for an audience or money. The shrine had to exist, and they were the one who loved the horse that much. StumbleUpon was a machine for landing in places like that and just <i>being</i> there for a minute. No sidebar clawing at you, and no "you might also like." A stranger's devotion, rendered in Comic Sans, and then the button again whenever you were ready.
