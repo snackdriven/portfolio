@@ -1,0 +1,4 @@
+WebAudio TinySynth by g200kg
+https://github.com/g200kg/webaudio-tinysynth
+Pinned commit: 3d75aee4b3f43cbd932265e7d60201fd5b770397
+Unmodified source; Apache-2.0 (see LICENSE).

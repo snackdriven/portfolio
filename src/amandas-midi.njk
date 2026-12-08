@@ -1,0 +1,46 @@
+---
+permalink: /amandas-midi.html
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amanda's MIDI Music · snackdriven.com</title>
+  <meta name="description" content="A little tribute jukebox with the twelve MIDI files from Amanda's Horsey Page.">
+  <link rel="canonical" href="https://snackdriven.com/amandas-midi.html">
+  <link rel="stylesheet" href="/assets/amandas-midi.css">
+  <script defer src="/assets/vendor/webaudio-tinysynth/webaudio-tinysynth.js"></script>
+  <script defer src="/assets/amandas-midi.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Listen to Music!</h1>
+    <p>A little tribute to <a href="https://geocities.ws/sixblue/music.html">Amanda&rsquo;s original music menu</a>.</p>
+    <p id="midi-status" role="status" aria-live="polite">Choose a song to play.</p>
+    <div class="controls">
+      <button id="midi-stop" type="button" disabled>Stop music</button>
+      <label for="midi-volume">Volume <input id="midi-volume" type="range" min="0" max="100" value="35"></label>
+    </div>
+    <ol id="midi-playlist">
+      <li><button type="button" value="closingtime.mid">Closing Time</button><span>Semisonic</span></li>
+      <li><button type="button" value="googoodollsiris.mid">Iris</button><span>Goo Goo Dolls</span></li>
+      <li><button type="button" value="thatthingyoudo.mid">That Thing You Do</button><span>from the motion picture</span></li>
+      <li><button type="button" value="friendsinlowplaces-garthbrooks.mid">Friends in Low Places</button><span>Garth Brooks</span></li>
+      <li><button type="button" value="imagine-lennon.mid">Imagine</button><span>John Lennon</span></li>
+      <li><button type="button" value="googoodollsname.mid">Name</button><span>Goo Goo Dolls</span></li>
+      <li><button type="button" value="wideopenspaces-dixiechicks.mid">Wide Open Spaces</button><span>Dixie Chicks</span></li>
+      <li><button type="button" value="everybody-backstreet.mid">Everybody</button><span>Backstreet Boys</span></li>
+      <li><button type="button" value="closeyoureyes-buffy.mid">Close Your Eyes</button><span>Buffy and the Vampire Slayer</span></li>
+      <li><button type="button" value="forrestgump.mid">Forrest Gump Theme</button><span>from the motion picture</span></li>
+      <li><button type="button" value="thisipromiseyou-nsync.mid">This I Promise You</button><span>&rsquo;N Sync</span></li>
+      <li><button type="button" value="breathe-faithhill.mid">Breathe</button><span>Faith Hill</span></li>
+    </ol>
+    <noscript><p>Enable JavaScript to play the MIDI files here. You can still <a href="https://geocities.ws/sixblue/music.html">visit Amanda&rsquo;s original playlist</a>.</p></noscript>
+    <hr>
+    <p class="footnote">Music from Amanda&rsquo;s Horsey Page. Sound by <a href="https://github.com/g200kg/webaudio-tinysynth">WebAudio TinySynth</a>. No music starts until you choose a song.</p>
+    <a href="/somebody-has-to-love-the-horse.html">Back to the horse</a>
+  </main>
+</body>
+</html>

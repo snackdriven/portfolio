@@ -1,5 +1,18 @@
 /* Optional, page-local old-web treatment. The normal essay is the initial view. */
 .geo-only { display: none; }
+.post-figure figcaption a { display: inline; }
+.post-figure .midi-launcher {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 3px 12px;
+  color: #000080 !important;
+  background: #ddd;
+  border: 3px outset #eee;
+  font: bold 14px 'Times New Roman', serif;
+  text-decoration: none !important;
+}
+.midi-launcher:active { border-style: inset; }
+.midi-launcher:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 .geo-toggle {
   display: inline;
   padding: 0;
