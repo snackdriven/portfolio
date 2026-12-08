@@ -1,6 +1,6 @@
 /* Optional, page-local old-web treatment. The normal essay is the initial view. */
 .geo-only { display: none; }
-.midi-launcher {
+.post-figure .midi-launcher {
   display: inline-block;
   margin-top: 12px;
   padding: 3px 12px;
