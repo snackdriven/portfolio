@@ -9,6 +9,8 @@ and numbered releases follow [Semantic Versioning](https://semver.org/spec/v2.0.
 
 ### Changed
 
+- Replace the puppet-theatre illustration's old rabbit-eared mote with the current diminutive dust-bunny design.
+
 - Center the Amanda homepage preview around its title and horses, and link it to Kayla's complete three-page PDF capture.
 
 - Crop the Horse essay's Amanda homepage preview around its title and guestbook links, retaining a full-size capture and explicit archive link.
