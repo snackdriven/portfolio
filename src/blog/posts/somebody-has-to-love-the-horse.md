@@ -1,6 +1,7 @@
 ---
 title: "Somebody has to love the horse"
 date: 2026-12-02
+updated: 2026-12-07
 permalink: /somebody-has-to-love-the-horse.html
 tag: reflection
 geocities: true
@@ -13,7 +14,17 @@ ogtitle: "Somebody has to love the horse · snackdriven.com"
 
 You told it what you were into. The weirder the better; it had categories for things I have never seen a dropdown admit to since. Then you hit Stumble and it handed you a page. Not a feed. A <i>page</i>, somebody's whole little corner: a guy who'd photographed every abandoned mall in Ohio, a recipe blog with strong opinions, a flash game, a physics demo, an essay by a stranger that rearranged something in your head. Thumbs up, thumbs down, hit the button again. It never asked what I was going to buy. My calendar was none of its business.
 
+<figure class="post-figure">
+  <a href="/assets/blog/stumbleupon-chrome-toolbar.png"><img src="/assets/blog/stumbleupon-chrome-toolbar.png" width="485" height="145" loading="lazy" alt="The StumbleUpon toolbar in an old Chrome window on a Mac, with Stumble, I like it and Share buttons."></a>
+  <figcaption>The button. StumbleUpon in Chrome.</figcaption>
+</figure>
+
 Somewhere out there was a <span class="geo-trigger">GeoCities page</span> that existed for one reason: somebody loved a horse. They learned HTML for it: tiled background, visitor counter at 000041, a guestbook. Not for an audience or money. The shrine had to exist, and they were the one who loved the horse that much. StumbleUpon was a machine for landing in places like that and just <i>being</i> there for a minute. No sidebar clawing at you, and no "you might also like." A stranger's devotion, rendered in Comic Sans, and then the button again whenever you were ready.
+
+<figure class="post-figure">
+  <a href="/assets/blog/amandas-horsey-page.png"><img src="/assets/blog/amandas-horsey-page.png" width="1224" height="1584" loading="lazy" alt="Amanda's Horsey Page: two horses flank the title above blue links to a horse quiz, awards and a guestbook, all on a green tiled horse background."></a>
+  <figcaption><a href="https://www.oocities.org/sixblue/index.html">Amanda&rsquo;s Horsey Page, preserved by ooCities.</a> Guestbook, horse quiz, awards and all.</figcaption>
+</figure>
 
 It shut down in 2018, after sixteen years, and we all got herded toward Mix: the same idea, after a branding department and a growth team got to it. It was not the same idea. I did not migrate. I just lost the button.
 
