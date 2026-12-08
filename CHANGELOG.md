@@ -9,6 +9,8 @@ and numbered releases follow [Semantic Versioning](https://semver.org/spec/v2.0.
 
 ### Changed
 
+- Add corrected shop artwork, reader previews, a short letter excerpt and warm paper details to the haunted-shop essay, with more of its characters in the copy.
+
 - Replace the puppet-theatre illustration's old rabbit-eared mote with the current diminutive dust-bunny design.
 
 - Center the Amanda homepage preview around its title and horses, and link it to Kayla's complete three-page PDF capture.
