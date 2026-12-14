@@ -2,61 +2,63 @@
 @font-face { font-family: "Chakra Petch"; src: url("fonts/ChakraPetch-Bold.ttf") format("truetype"); font-weight: 700; }
 @font-face { font-family: "Inter"; src: url("fonts/Inter-Regular.ttf") format("truetype"); font-weight: 400; }
 @font-face { font-family: "Inter"; src: url("fonts/Inter-Bold.ttf") format("truetype"); font-weight: 700; }
-@page { size: Letter; margin: .5in .6in; }
+@page { size: Letter; margin: .46in .56in; }
 * { box-sizing: border-box; }
-body { margin: 0; color: #352f3f; font: 9.1pt/1.26 "Inter", Arial, sans-serif; font-feature-settings: "calt" 0, "liga" 0; }
-header { border-top: 3pt solid #167887; padding-top: 4pt; padding-bottom: 4pt; border-bottom: .7pt solid #ded5e5; }
-h1 { font: 700 26pt/1.05 "Chakra Petch", Arial, sans-serif; letter-spacing: .6pt; color: #49335f; margin: 0 0 5pt; }
-.headline { color: #167887; font-size: 10.5pt; font-weight: bold; margin: 0 0 5pt; }
-.contact { color: #665d70; font-size: 9pt; line-height: 1.4; margin: 0; }
+body { margin: 0; color: #352f3f; font: 9pt/1.28 "Inter", Arial, sans-serif; font-feature-settings: "calt" 0, "liga" 0; }
+header { border-top: 3pt solid #167887; padding: 7pt 10pt 6pt; background: linear-gradient(90deg, #f7f4fa 0%, #f2f9fa 100%); border-radius: 0 0 3pt 3pt; margin-bottom: 2pt; }
+h1 { font: 700 24.5pt/1.05 "Chakra Petch", Arial, sans-serif; letter-spacing: .6pt; color: #49335f; margin: 0 0 3.5pt; }
+.headline { color: #167887; font-size: 10.1pt; font-weight: bold; margin: 0 0 3.5pt; }
+.contact { color: #665d70; font-size: 8.8pt; line-height: 1.4; margin: 0; }
 a { color: inherit; text-decoration: none; }
-h2 { margin: 6pt 0 3pt; padding-bottom: 2pt; border-bottom: .6pt solid #ded5e5; color: #704a88; font-size: 9.5pt; letter-spacing: 0; }
+h2 { margin: 9pt 0 3pt; color: #704a88; font-size: 9.6pt; letter-spacing: .4pt; }
 p { margin: 0 0 3pt; }
 .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; }
-.company { font-size: 10pt; font-weight: bold; color: #49335f; }
-.date { white-space: nowrap; font-size: 9pt; color: #716579; }
-.role { font-weight: bold; font-size: 9.3pt; }
-ul { margin: 2pt 0 4pt; padding-left: 13pt; }
-li { margin-bottom: 1pt; }
-li::marker { color: #167887; font-size: 8pt; }
-.project { margin-bottom: 4pt; padding-left: 9pt; border-left: 2pt solid #a9d1d8; }
+.company { font-size: 9.8pt; font-weight: bold; color: #49335f; }
+.date { white-space: nowrap; font-size: 8.8pt; color: #716579; }
+.role { font-weight: bold; font-size: 9.1pt; }
+ul { margin: 2pt 0 4.5pt; padding-left: 13pt; list-style-type: disc; }
+li { margin-bottom: 2pt; }
+li::marker { color: #167887; font-size: 7.5pt; }
+.project { margin-bottom: 4pt; padding: 3.5pt 8pt; border-left: 2.5pt solid #167887; background: #f8f6fa; border-radius: 0 3pt 3pt 0; }
 .project strong, .skills strong { color: #49335f; }
-.skills { margin-bottom: 3pt; font-size: 9.3pt; }
-</style></head><body><header><h1>Kayla Young</h1><p class="headline">QA Engineer | Software Testing &amp; Test Automation</p>
+.skills { margin-bottom: 2.5pt; font-size: 9pt; }
+</style></head><body><header><h1>Kayla Young</h1><p class="headline">QA Engineer | Software Quality &amp; Test Automation</p>
 <p class="contact">Bentonville, AR | Remote | <a href="mailto:kayla@snackdriven.com">kayla@snackdriven.com</a></p>
 <p class="contact"><a href="https://snackdriven.com/portfolio/">snackdriven.com/portfolio</a> | <a href="https://linkedin.com/in/snackdriven">linkedin.com/in/snackdriven</a> | <a href="https://github.com/snackdriven">github.com/snackdriven</a></p>
 </header>
 <h2>Summary</h2>
-<p>QA engineer with 6+ years of experience testing healthcare and SaaS applications. Hands-on experience in exploratory and regression testing, API validation, Playwright end-to-end automation, and release readiness. Investigates complex defects and verifies that workflows persist the expected data.</p>
-<h2>Experience</h2>
+<p>QA engineer with 6+ years finding what breaks in healthcare and SaaS software before users do. Pairs exploratory testing and API checks with Playwright automation, hardens CI test infrastructure, and verifies that claimed fixes actually hold up in saved state across conventional and AI-assisted systems.</p>
+<h2>Work experience</h2>
 <div class="row"><span class="company">Chorus Innovations</span><span class="date">Apr 2023 - Present | Remote</span></div>
-<div class="row"><span class="role">Senior QA Engineer</span><span class="date">Sep 2026 - Present</span></div>
-<div class="row"><span class="role">Senior QA Specialist</span><span class="date">Sep 2024 - Sep 2026</span></div>
+<div class="row"><span class="role">Senior QA Engineer</span><span class="date">Jun 2026 - Present</span></div>
+<div class="row"><span class="role">Senior QA Specialist</span><span class="date">Sep 2024 - Jun 2026</span></div>
 <p>Selected work across both roles</p>
 <ul>
-<li>Developed and maintained Playwright end-to-end coverage for multi-step healthcare workflows. Defined test cases and validated AI-assisted changes to tests and shared setup.</li>
-<li>Built GraphQL test-data seeding with retries for transient failures and safeguards against production writes. Configured Playwright projects with explicit seed dependencies and parallel or single-worker execution.</li>
-<li>Troubleshot GitHub Actions failures involving caching, timeouts, build sequencing, and flaky navigation tests.</li>
-<li>Extended shared test setup and flake reporting across suites. Documented how to run the suites and how the harness was organized.</li>
-<li>Led a staging investigation using save-and-readback checks to identify data integrity risks. Chose API or UI coverage based on where business rules ran and how data was stored.</li>
-<li>Coordinated release readiness by reconciling ticket scope with merged code, preparing staging smoke tests, and documenting rollback versions.</li>
+<li>Investigated staging builds with save-and-readback checks, grouping high-volume findings (250 findings into 23 patterns) to surface data integrity risks and open product calls.</li>
+<li>Verified defect reports with repeat reproduction, independent review, network traces, and saved-state readbacks; cut or narrowed claims when evidence failed.</li>
+<li>Owned feature QA and built Playwright coverage across multi-tenant workflows and RBAC permissions, codifying AI-discovered runs into deterministic scripts.</li>
+<li>Hardened test infrastructure with GraphQL seeding, read-only prod and destructive-action gates, step/trace capture, and failure-repair bundles.</li>
+<li>Troubleshot GitHub Actions failures across caching, timeouts, build order, and flaky tests; expanded shared setup, flake reporting, and suite docs.</li>
+<li>Managed release readiness with deploy-SHA and schema checks, staging smokes, and an AI-assisted status workflow with QA sign-off.</li>
 </ul>
 <div class="row"><span class="role">Software QA Specialist</span><span class="date">Apr 2023 - Sep 2024</span></div>
 <ul>
-<li>Performed exploratory, regression, smoke, and API testing across healthcare applications. Tracked defects and coverage in Jira and Testmo.</li>
+<li>Ran exploratory, regression, smoke, and API testing across healthcare apps; tracked bugs and coverage in Jira.</li>
 </ul>
 <div class="row"><span class="company">Ultranauts Inc</span><span class="date">Feb 2020 - Feb 2023 | Remote</span></div>
 <div class="row"><span class="role">Software Quality Engineer II</span><span class="date">Oct 2021 - Feb 2023</span></div>
 <ul>
-<li>Planned exploratory and regression tests for multi-role workflows and complex business rules. Weighed automation benefits against maintenance costs.</li>
+<li>Planned exploratory and regression coverage for multi-role workflows and complex business rules, weighing automation value against maintenance cost.</li>
 </ul>
 <div class="row"><span class="role">QA Tester / Software QA Engineer I</span><span class="date">Feb 2020 - Sep 2021</span></div>
-<p>Performed manual and exploratory testing across client projects.</p>
+<p>Ran manual and exploratory testing across client projects, investigating and writing up software defects.</p>
 <h2>Selected projects</h2>
-<p class="project"><strong><a href="https://snackdriven.com/portfolio/projects/al80-studio.html">AL80 Studio.</a></strong> Verified a keyboard-display fix on hardware after finding that transfer logs reported success while the old image stayed on screen.</p>
-<p class="project"><strong><a href="https://snackdriven.com/portfolio/projects/qa-workflow.html">Personal QA workflow.</a></strong> Designed an AI-assisted process for investigating defects and reviewing evidence, with human-owned QA acceptance decisions.</p>
-<h2>Skills &amp; tools</h2>
-<p class="skills"><strong>QA:</strong> Exploratory, regression, and smoke testing, test planning, defect investigation, acceptance criteria, release validation</p>
-<p class="skills"><strong>Automation &amp; CI:</strong> Playwright, end-to-end testing, test-data seeding, parallel execution, flaky-test troubleshooting, GitHub Actions</p>
-<p class="skills"><strong>Tools:</strong> API testing, GraphQL, SQL familiarity, Jira, Testmo, Git</p>
+<p class="project"><strong><a href="https://snackdriven.com/portfolio/projects/agent-evaluation.html">Paging Dr. Placebo.</a></strong> (AI Agent Evaluation) Built a synthetic healthcare scheduling lab that checks whether an agent&rsquo;s &ldquo;booked&rdquo; claim matches saved state, with planted contradictions to test the checker itself.</p>
+<p class="project"><strong>QA Agent Runtime.</strong> (Agent Reliability) Designed cross-agent permission checks, execution receipts, and offline regression scenarios for authorization boundaries and delegated work.</p>
+<p style="font-size:8.6pt;color:#665d70;margin:2pt 0 4pt;">Personal projects built by defining requirements and acceptance checks, directing AI implementation, and testing the output.</p>
+<h2>Technical skills</h2>
+<p class="skills"><strong>Test Automation &amp; CI:</strong> Playwright (TypeScript), Vitest, Playwright traces, GraphQL seeding, GitHub Actions, Node.js</p>
+<p class="skills"><strong>Quality &amp; Investigation:</strong> Multi-tenant RBAC, exploratory QA, API &amp; schema checks, Chrome DevTools, HAR scrubbing</p>
+<p class="skills"><strong>AI Evaluation &amp; Agents:</strong> Agent-output evaluation, false-success detection, deterministic evaluators, ambiguity gates, MCP</p>
+<p class="skills"><strong>APIs, Data &amp; Tooling:</strong> GraphQL, REST APIs, SQL, ESLint, Git, GitHub, Jira, Confluence</p>
 </body></html>

@@ -7,8 +7,8 @@ from pypdf.generic import DictionaryObject, NameObject
 
 
 READING_LABELS = [
-    'AL80 Studio.', 'Personal QA workflow.',
-    'QA:', 'Automation & CI:', 'Tools:',
+    'Paging Dr. Placebo.', 'QA Agent Runtime.',
+    'Test Automation & CI:', 'Quality & Investigation:', 'AI Evaluation & Agents:', 'APIs, Data & Tooling:',
 ]
 
 
@@ -131,8 +131,7 @@ def render():
     expected_links = {
         'mailto:kayla@snackdriven.com', 'https://snackdriven.com/portfolio/',
         'https://linkedin.com/in/snackdriven', 'https://github.com/snackdriven',
-        'https://snackdriven.com/portfolio/projects/qa-workflow.html',
-        'https://snackdriven.com/portfolio/projects/al80-studio.html',
+        'https://snackdriven.com/portfolio/projects/agent-evaluation.html',
     }
     links = {
         annotation.get_object().get('/A', {}).get('/URI')
@@ -147,10 +146,10 @@ def render():
         descriptor = leaf.get('/FontDescriptor')
         descriptor = descriptor.get_object() if descriptor else {}
         assert any(key in descriptor for key in ['/FontFile', '/FontFile2', '/FontFile3']), f'Expected embedded font: {font.get("/BaseFont")}'
-    text = reader.pages[0].extract_text()
+    text = ' '.join(reader.pages[0].extract_text().split())
     for required in [
         'Kayla Young', 'Chorus Innovations', 'Ultranauts', 'Playwright',
-        'GraphQL test-data seeding', 'GitHub Actions', 'AI-assisted changes',
+        'GraphQL seeding', 'GitHub Actions', 'deterministic scripts',
     ]:
         assert required in text, f'Missing extracted resume content: {required}'
     reading_text = ' '.join(structure_text(reader).split())
