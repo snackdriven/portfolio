@@ -52,6 +52,7 @@ html { scroll-behavior:smooth; scroll-padding-top:24px; }
 #portfolio-overview summary { color:var(--green); font-size:0.75rem; padding-block:9px; cursor:inherit; }
 #portfolio-overview details > p { color:var(--muted); font-size:0.75rem; margin-top:6px; }
 #portfolio-overview .pr-products { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:30px; }
+#portfolio-overview .pr-products + .pr-products { margin-top:29px; }
 #portfolio-overview .pr-preview { display:grid; grid-template-rows:minmax(0,1fr); overflow:hidden; aspect-ratio:16 / 10; background:var(--bg-inset); }
 #portfolio-overview .pr-preview img { display:block; width:100%; height:100%; min-width:0; min-height:0; object-fit:cover; object-position:center top; }
 #portfolio-overview figcaption { color:var(--muted); font-size:0.6875rem; padding-top:8px; margin-bottom:17px; }

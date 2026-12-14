@@ -40,8 +40,8 @@
         <a class="project-link pr-link" href="projects/release-readiness.html#shared-qa">See the shared test setup example</a>
       </div>
       <dl class="pr-evidence">
-        <div><dt>Test data and execution</dt><dd>I built GraphQL test-data seeding with a prod-write kill switch, destructive-action gates, and ambiguity pauses so walkers stop and show a screenshot instead of guessing on a fuzzy match.</dd></div>
-        <div><dt>CI and trace capture</dt><dd>I turn AI-discovered browser runs into deterministic Playwright scripts with step logs and failure-repair bundles, and troubleshoot GitHub Actions timeouts, caching, and flaky tests.</dd></div>
+        <div><dt>Test data and execution</dt><dd>I designed GraphQL test-data seeding with a prod-write kill switch, destructive-action gates, and ambiguity pauses so walkers stop and show a screenshot instead of guessing on a fuzzy match.</dd></div>
+        <div><dt>CI and trace capture</dt><dd>I directed AI-assisted Playwright codification with step logs and failure-repair bundles, and troubleshot GitHub Actions timeouts, caching, and flaky tests.</dd></div>
         <div><dt>My role</dt><dd>I owned feature QA across multi-tenant workflows and RBAC permissions, defined end-to-end cases, and tested AI-assisted changes to shared setup.</dd></div>
       </dl>
     </article>
@@ -60,14 +60,17 @@
         <div><p class="pr-context">Personal QA tooling</p><h3>A QA packet I can actually use.</h3><p class="pr-copy">I designed runbooks that bring ticket context and prior findings into a QA packet I can test from.</p><a class="project-link pr-link" href="projects/qa-workflow.html">Inside the workflow</a></div>
         <div><p class="pr-review">Review caught incorrect environment labels and a loading screen presented as a saved result.</p></div>
       </article>
-      <article class="project pr-case" id="agent-evaluation">
-        <div><p class="pr-context">Agent evaluation &middot; Personal project</p><h3>Did the agent actually book it?</h3><a class="project-link pr-link" href="projects/agent-evaluation.html">Read the case study</a></div>
-        <dl class="pr-evidence"><div><dt>The problem</dt><dd>A scheduling agent can say &ldquo;booked&rdquo; when no appointment was saved. The person relying on it is left with a promise the system never kept.</dd></div><div><dt>My work</dt><dd>I specified Paging Dr. Placebo: a synthetic lab that compares the agent&rsquo;s claim with saved state. I defined the requirements and acceptance checks, directed implementation, and used planted contradictions to test the checker.</dd></div><div><dt>The boundary</dt><dd>Fictional data and a deterministic default agent. This demonstrates evaluation-harness behavior, not live-model accuracy or clinical readiness.</dd></div></dl>
-      </article>
-      <article class="project pr-case" id="agent-runtime">
-        <div><p class="pr-context">Agent reliability &middot; Personal project</p><h3>QA Agent Runtime</h3></div>
-        <dl class="pr-evidence"><div><dt>The problem</dt><dd>Delegated coding agents are great at saying &ldquo;done&rdquo; without proving what they touched or whether they stayed in bounds.</dd></div><div><dt>My work</dt><dd>I built a permission seatbelt for coding agents: cross-agent authorization checks, execution receipts, and offline regression scenarios for delegated work.</dd></div><div><dt>The boundary</dt><dd>Private repo; offline rule scenarios and held-out cases rather than live scheduled production alerts.</dd></div></dl>
-      </article>
+      <div class="pr-products">
+        <article class="project" id="agent-evaluation">
+          <p class="pr-context">Agent evaluation &middot; Personal project</p><h3>Did the agent actually book it?</h3>
+          <dl class="pr-evidence"><div><dt>The problem</dt><dd>A scheduling agent can say &ldquo;booked&rdquo; when no appointment was saved. The person relying on it is left with a promise the system never kept.</dd></div><div><dt>My work</dt><dd>I specified Paging Dr. Placebo: a synthetic lab that compares the agent&rsquo;s claim with saved state. I defined the requirements and acceptance checks, directed implementation, and used planted contradictions to test the checker.</dd></div><div><dt>The boundary</dt><dd>Fictional data and a deterministic default agent. This demonstrates evaluation-harness behavior, not live-model accuracy or clinical readiness.</dd></div></dl>
+          <div class="pr-product-links"><a class="project-link pr-link" href="projects/agent-evaluation.html">Read the case study</a></div>
+        </article>
+        <article class="project" id="agent-runtime">
+          <p class="pr-context">Agent reliability &middot; Personal project</p><h3>QA Agent Runtime</h3>
+          <dl class="pr-evidence"><div><dt>The problem</dt><dd>Delegated coding agents are great at saying &ldquo;done&rdquo; without proving what they touched or whether they stayed in bounds.</dd></div><div><dt>My work</dt><dd>I built a permission seatbelt for coding agents: cross-agent authorization checks, execution receipts, and offline regression scenarios for delegated work.</dd></div><div><dt>The boundary</dt><dd>Private repo; offline rule scenarios and held-out cases rather than live scheduled production alerts.</dd></div></dl>
+        </article>
+      </div>
       <div class="pr-products">
         <article class="project">
           <figure><a class="pr-preview" href="projects/al80-studio.html" aria-label="Read the AL80 Studio case study"><img src="/assets/projects/al80-offline.jpg" width="1265" height="889" loading="lazy" alt="AL80 Studio controls and a disconnected keyboard-display preview."></a><figcaption>Actual app &middot; Disconnected preview</figcaption></figure>
