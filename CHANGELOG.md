@@ -9,6 +9,8 @@ and numbered releases follow [Semantic Versioning](https://semver.org/spec/v2.0.
 
 ### Security
 
+- Update the transitive Jest dependency `cross-spawn` to 7.1.2 to address Windows command and argument injection advisories GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh and GHSA-w3gc-668g-rf8f.
+
 - Update the transitive commitlint dependency `es-toolkit` to 1.54.0 to address GHSA-mc5p-3gj7-h877.
 
 ### Changed
