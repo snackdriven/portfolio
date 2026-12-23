@@ -12,8 +12,8 @@
     "commit:check": "commitlint"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.0.0",
-    "@11ty/eleventy-plugin-rss": "^3.1.0",
+    "@11ty/eleventy": "^3.2.0",
+    "@11ty/eleventy-plugin-rss": "^4.0.1",
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.4",
     "czg": "^1.14.0",
@@ -26,6 +26,14 @@
     "sanitize-html": "^2.18.1"
   },
   "engines": {
-    "node": ">=22.12.0"
+    "node": ">=22.15.0"
+  },
+  "overrides": {
+    "jsdom": {
+      "parse5": "^8.1.1"
+    },
+    "@types/jsdom": {
+      "parse5": "^8.1.1"
+    }
   }
 }

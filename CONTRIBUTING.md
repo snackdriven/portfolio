@@ -2,7 +2,11 @@
 
 ## Commits
 
-Use Node.js 22.12 or later and install the locked dependencies with `npm ci`.
+Use Node.js 22.15 or later and install the locked dependencies with `npm ci`.
+
+The RSS plugin requires Node 22.15+. Scoped `parse5` overrides keep JSDOM and its
+types on the patched parser until their upstream dependency ranges are updated.
+
 Stage the files for one change, then run `npm run commit` to use czg's
 interactive prompts. No global install or Git hook is required. Use a short
 imperative summary and an optional scope:
