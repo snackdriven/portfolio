@@ -7,6 +7,10 @@ and numbered releases follow [Semantic Versioning](https://semver.org/spec/v2.0.
 
 ## [Unreleased]
 
+### Security
+
+- Update the transitive commitlint dependency `es-toolkit` to 1.54.0 to address GHSA-mc5p-3gj7-h877.
+
 ### Changed
 
 - Add corrected shop artwork, reader previews, a short letter excerpt and warm paper details to the haunted-shop essay, with more of its characters in the copy.
